@@ -1,0 +1,3973 @@
+{
+  "version": "2.0.0",
+  "updated_at": "2026-12-03",
+  "scenes": [
+    {
+      "id": "scene_01_sunset_beach",
+      "title": "海边日落 · 15分钟逆光胶片九宫格",
+      "subtitle": "黄金时刻暖调发丝光 · 逆光不黑脸",
+      "category": "海边日落",
+      "lighting": "日落逆光 / 侧逆光",
+      "best_time": "日落前 40 分钟至日落后 10 分钟",
+      "estimated_minutes": 15,
+      "difficulty": "新手友好",
+      "default_lut_id": "fuji_nc",
+      "cover_gradient": [
+        "#1F1A24",
+        "#B85334",
+        "#F4B860"
+      ],
+      "tags": [
+        "海边",
+        "逆光",
+        "发丝光",
+        "胶片感",
+        "显腿长"
+      ],
+      "lighting_tip": "太阳落到海平面上方 15° 时最出片；人物背对太阳、镜头微微避开直射眩光，宁可背景略亮也要保证人脸通透。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.8",
+            "shutter_min": "≥ 1/200s（防海风吹乱糊片）",
+            "iso": "AUTO（上限 800）",
+            "ev": "+0.7（逆光提亮人脸）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "肖像",
+            "contrast": -1,
+            "saturation": 1,
+            "sharpness": -1,
+            "picture_profile": "关（进阶可选 PP6 Cine2）",
+            "white_balance": "手动色温 5800K",
+            "wb_shift": {
+              "ab": "A2",
+              "gm": "M1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "当前焦段最大光圈（f/3.5–5.6）",
+              "focal_tip": "拧到 35–50mm 拍半身，避免 16mm 拍人显脸宽",
+              "bokeh_tip": "让人物离海面背景远一些，一样有柔和橘色光斑"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.8 ~ f/2.0",
+              "focal_tip": "等效 45mm，退后 2.5 米拍全身、1.2 米拍半身",
+              "bokeh_tip": "收半档到 f/1.8 既保留海平线层次又防逆光紫边"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "等效 84mm，退后 3–4 米拍绝美压缩感日落特写",
+              "bokeh_tip": "背景浪花直接化成奶油橘光斑，最出大片"
+            }
+          },
+          "beginner_menu_guide": [
+            "按机身 Fn 键 → 创意风格 → 选「肖像」，按右键将对比度 -1、饱和度 +1、锐度 -1",
+            "按 Fn 键 → 白平衡 → 选「色温/滤光片」调 5800K → 按右键进网格往右上挪到 A2 M1",
+            "切换到 A 档（光圈优先），曝光补偿转盘拧到 +0.7，确认人脸/眼部对焦已开启"
+          ],
+          "linked_lut_id": "fuji_nc"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（或 4K30 实况截图）",
+          "focal_zoom": "2x（等效 40mm，拍人像不拉宽）",
+          "exposure": {
+            "mode": "PRO 自动曝光 + 点击人脸锁测光",
+            "ev": "+0.3 ~ +0.7",
+            "iso_range": "50 - 400",
+            "shutter_tip": "海边光线充足自动快门即可，海浪奔跑时切 M 档 1/250s"
+          },
+          "color_tone": {
+            "color_profile": "普通（直出省心）/ D-Log M（大光比推荐回 App 还原）",
+            "white_balance": "手动 5600K（防止自动白平衡把橘色晚霞拍白）",
+            "glamour_effect": "柔肤开（轻度 20%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双击屏幕开启智能跟随 6.0 锁人"
+          },
+          "beginner_menu_guide": [
+            "屏幕右侧点 1x 切到 2x，避免广角边缘把腿和脸拉变形",
+            "左滑进专业模式（PRO）→ 白平衡改手动 5600K，曝光补偿调到 +0.3",
+            "逆光太强时开 D-Log M 保留天空细节，拍完导回本 App 一键套「富士 NC」"
+          ],
+          "linked_lut_id": "fuji_nc"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.5,
+            "shutter_hint": "1/250s",
+            "iso_hint": "ISO 64",
+            "wb_kelvin": 5600,
+            "meter_scene_label": "日落逆光 · 9.4 EV"
+          },
+          "linked_lut_id": "fuji_nc",
+          "lut_intensity": 80,
+          "quick_tips": [
+            "长按人脸锁定对焦，手指微向上滑拉亮 0.5 档 EV 防黑脸",
+            "拍全身一定蹲低到腰部高度，地平线放在画面下三分之一处"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s01_shot_01",
+          "order_index": 1,
+          "title": "远景定调 · 踏浪背影漫步",
+          "shot_type": "全景",
+          "wireframe_style": "back_silhouette",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.38,
+            "subject_height_ratio": 0.42,
+            "pitch_deg_range": [
+              -3,
+              5
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "人站右三分之一线，水平机位留出大面积晚霞与海面",
+          "director_scripts": [
+            "慢慢往海边走两步，不要回头",
+            "右手自然提一下裙摆或外套衣角",
+            "头微微向右转 15°，让侧脸轮廓露出来"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s01_shot_02",
+          "order_index": 2,
+          "title": "全身拉腿 · 低机位迎风回眸",
+          "shot_type": "全身",
+          "wireframe_style": "low_angle_stride",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.22,
+            "subject_height_ratio": 0.68,
+            "pitch_deg_range": [
+              6,
+              15
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "蹲低至腰部高度，微微仰拍 10°，脚底贴近画面下缘留一点点沙滩",
+          "director_scripts": [
+            "左脚往前迈一小步，重心放在后脚",
+            "身体侧着站，听到我数 3 再回头看镜头笑",
+            "手顺势拨一下被风吹乱的头发"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s01_shot_03",
+          "order_index": 3,
+          "title": "半身逆光 · 撩发发丝光",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.16,
+            "subject_height_ratio": 0.72,
+            "pitch_deg_range": [
+              -4,
+              6
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "切 2x 中焦平视，把落日藏在人物肩后拍出金色发丝边缘光",
+          "director_scripts": [
+            "身体侧 45° 对着我，肩膀放松往下沉",
+            "右手轻轻把头发撩到耳后，手肘不要抬太高",
+            "眼神看我镜头斜下方，轻轻抿嘴笑"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s01_shot_04",
+          "order_index": 4,
+          "title": "情绪近景 · 挡光剪影互动",
+          "shot_type": "近景",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.14,
+            "subject_height_ratio": 0.78,
+            "pitch_deg_range": [
+              -5,
+              5
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "切 2x/3x 贴近拍胸上特写，让阳光从指缝漏进画面",
+          "director_scripts": [
+            "抬起一只手放在额头前假装挡太阳",
+            "下巴微微收一点，眼神透过指缝看远方",
+            "不用刻意笑，保持放松发呆的感觉"
+          ],
+          "focal_override": "2x",
+          "ev_override": "+0.3"
+        },
+        {
+          "id": "s01_shot_05",
+          "order_index": 5,
+          "title": "氛围抓拍 · 沿着浪线小跑",
+          "shot_type": "互动",
+          "wireframe_style": "low_angle_stride",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.25,
+            "subject_height_ratio": 0.6,
+            "pitch_deg_range": [
+              2,
+              10
+            ],
+            "roll_tolerance_deg": 3.5
+          },
+          "camera_angle_tip": "摄影师横移跟拍连按快门，留出人物奔跑前方的海面空间",
+          "director_scripts": [
+            "沿着水边往左边轻轻跑三步",
+            "头转向我这边大笑，不用看镜头",
+            "裙子或衣角甩起来，连拍 5 张挑最自然的一张"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s01_shot_06",
+          "order_index": 6,
+          "title": "收尾剪影 · 蓝橘交界剪影",
+          "shot_type": "背影",
+          "wireframe_style": "back_silhouette",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.32,
+            "subject_height_ratio": 0.52,
+            "pitch_deg_range": [
+              0,
+              8
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "主动降曝光 EV -0.7，把天空拍成深橘紫渐变，人物变成高级剪影",
+          "director_scripts": [
+            "背对我站直，双手举过头顶伸个懒腰",
+            "或者双手张开面朝大海，轮廓要舒展",
+            "保持 2 秒不动，我压暗天空抓剪影"
+          ],
+          "focal_override": "1x",
+          "ev_override": "-0.7"
+        }
+      ]
+    },
+    {
+      "id": "scene_02_vintage_cafe",
+      "title": "复古咖啡馆 · 窗边氛围感显白半身",
+      "subtitle": "室内暖灯去黄偏 · 像佳能直出般通透",
+      "category": "咖啡馆",
+      "lighting": "室内侧逆窗光 + 暖色吊灯",
+      "best_time": "下午 14:00 - 16:30（自然窗光最柔和）",
+      "estimated_minutes": 12,
+      "difficulty": "新手友好",
+      "default_lut_id": "canon_portrait",
+      "cover_gradient": [
+        "#261C16",
+        "#6E4B3A",
+        "#D9B38C"
+      ],
+      "tags": [
+        "咖啡馆",
+        "显白",
+        "窗边光",
+        "闺蜜互拍",
+        "室内"
+      ],
+      "lighting_tip": "一定选靠窗座位，让自然光从侧前方 45° 打在脸上；切忌正坐头顶射灯正下方（容易照出眼袋和法令纹）。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.4 ~ f/2.0",
+            "shutter_min": "≥ 1/100s（室内静坐防抖）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "+0.7（室内压暗墙面易拉低曝光，补亮显白）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "单点中 / 广域 + 眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "肖像",
+            "contrast": -1,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 4600K（中和室内黄灯）",
+            "wb_shift": {
+              "ab": "B1",
+              "gm": "M2"
+            },
+            "soft_skin": "中"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈（f/3.5–4.5）",
+              "focal_tip": "隔着小圆桌用 28–35mm，ISO 上限放宽到 3200",
+              "bokeh_tip": "用桌上的咖啡杯做前景虚化，氛围感立刻拉满"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.4 ~ f/1.8",
+              "focal_tip": "坐对面距离刚好拍桌面+半身，室内低光神器",
+              "bokeh_tip": "f/1.4 全开背景吊灯直接变成柔和光斑"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8",
+              "focal_tip": "需要退到邻桌或走道拍特写，避开杂乱邻座",
+              "bokeh_tip": "极强虚化把杂乱咖啡店背景一键抹平"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 白平衡 → 色温降到 4600K，按右键进网格偏 B1 M2（去黄提粉白）",
+            "按 Fn 键 → 创意风格选「肖像」，对比度 -1、锐度 -1，美肤效果开「中」",
+            "切 A 档拧最大光圈，曝光补偿 +0.7，安静咖啡馆记得在菜单里开启「静音拍摄」"
+          ],
+          "linked_lut_id": "canon_portrait"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（弱光推荐开启低光优化）",
+          "focal_zoom": "2x（等效 40mm 坐对面拍半身刚好）",
+          "exposure": {
+            "mode": "PRO 自动曝光",
+            "ev": "+0.3 ~ +0.7",
+            "iso_range": "50 - 1600",
+            "shutter_tip": "室内光线偏暗时保持手持稳定，依托三轴云台防抖"
+          },
+          "color_tone": {
+            "color_profile": "普通（人像直出自然）",
+            "white_balance": "手动 4500K（消除咖啡馆黄灯发橘）",
+            "glamour_effect": "柔肤开（中度 35%）"
+          },
+          "gimbal": {
+            "follow_mode": "俯仰锁定（平拍桌面与半身更稳）"
+          },
+          "beginner_menu_guide": [
+            "右侧点击 1x 切到 2x，避免把桌上杯子和脸拍歪",
+            "左滑进 PRO → 白平衡手动 4500K，曝光补偿 +0.3 提亮肤色",
+            "开启柔肤功能，利用咖啡杯做左下角前景"
+          ],
+          "linked_lut_id": "canon_portrait"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.7,
+            "shutter_hint": "1/100s",
+            "iso_hint": "ISO 250",
+            "wb_kelvin": 4600,
+            "meter_scene_label": "室内窗光 · 6.8 EV"
+          },
+          "linked_lut_id": "canon_portrait",
+          "lut_intensity": 78,
+          "quick_tips": [
+            "开启静音快门或耳机提示模式，在安静咖啡馆不社死",
+            "用桌上的拿铁或甜品放在画面底边 1/5 当作前景层次"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s02_shot_01",
+          "order_index": 1,
+          "title": "窗边侧颜 · 托腮看窗外",
+          "shot_type": "半身",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.18,
+            "subject_height_ratio": 0.68,
+            "pitch_deg_range": [
+              -5,
+              4
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "坐斜对面与人物眼睛齐平，让窗光从侧面勾勒鼻梁与下颌线",
+          "director_scripts": [
+            "身体微微前倾靠在桌边，不要靠椅背",
+            "靠近窗户那只手轻轻托住下巴",
+            "眼神看向窗外发呆，嘴角留一点点笑意"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s02_shot_02",
+          "order_index": 2,
+          "title": "端杯互动 · 假装喝咖啡看镜头",
+          "shot_type": "近景",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.14,
+            "subject_height_ratio": 0.74,
+            "pitch_deg_range": [
+              -4,
+              4
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "切 2x 框住肩膀以上与咖啡杯，杯口稍微遮住下巴显脸小",
+          "director_scripts": [
+            "双手捧起咖啡杯举到嘴边位置",
+            "不要真的低头喝，眼睛抬起来看镜头",
+            "肩膀微微耸一下，做个俏皮放松的表情"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s02_shot_03",
+          "order_index": 3,
+          "title": "低头氛围 · 搅拌咖啡 / 翻书",
+          "shot_type": "半身",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.66,
+            "pitch_deg_range": [
+              -10,
+              -2
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "机位略高 10° 微微俯拍，把桌面甜品、咖啡与人物一起装入",
+          "director_scripts": [
+            "低头看桌上的咖啡，右手拿勺子轻轻搅一下",
+            "左手自然搭在桌沿或轻抚书页",
+            "头稍微歪向有窗户的那一侧"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s02_shot_04",
+          "order_index": 4,
+          "title": "前景虚化 · 透过杯子抓拍笑颜",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.12,
+            "subject_height_ratio": 0.78,
+            "pitch_deg_range": [
+              -3,
+              3
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "把摄影师面前的玻璃杯紧贴镜头左下角形成前景虚化，切 3x 抓拍",
+          "director_scripts": [
+            "保持刚才坐姿，假装我讲了个笑话自然笑出来",
+            "可以用一只手轻轻捂嘴笑或撑额头",
+            "眼神往镜头旁边看一点更自然"
+          ],
+          "focal_override": "3x"
+        },
+        {
+          "id": "s02_shot_05",
+          "order_index": 5,
+          "title": "门口打卡 · 站立手拿外带杯",
+          "shot_type": "全身",
+          "wireframe_style": "full_standing",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.7,
+            "pitch_deg_range": [
+              4,
+              10
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "走到店外招牌下，机位放低至腰部把复古门头拍完整",
+          "director_scripts": [
+            "靠在咖啡店木门旁，一条腿往前伸半步",
+            "一只手提着外带咖啡杯，另一只手插兜",
+            "看镜头大方笑，或者假装刚推门走出来"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s02_shot_06",
+          "order_index": 6,
+          "title": "桌面空镜 · 咖啡与光影拼图收尾",
+          "shot_type": "特写",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.25,
+            "subject_height_ratio": 0.55,
+            "pitch_deg_range": [
+              -35,
+              -15
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "45° 俯拍桌面咖啡拉花与手部入镜，做九宫格中心拼图高级感爆棚",
+          "director_scripts": [
+            "把一只手轻轻搭在咖啡杯把手上",
+            "露出袖口和手表/戒指细节",
+            "保持静止 1 秒，我对齐桌面斜线构图"
+          ],
+          "focal_override": "2x"
+        }
+      ]
+    },
+    {
+      "id": "scene_03_neon_hk_night",
+      "title": "城市夜景街头 · 港风霓虹与路灯氛围",
+      "subtitle": "暗部纯净不糊片 · 电影感青橙撞色",
+      "category": "夜景港风",
+      "lighting": "夜间霓虹招牌 / 路灯顶侧光",
+      "best_time": "晚上 19:30 - 22:00（商铺霓虹全亮）",
+      "estimated_minutes": 15,
+      "difficulty": "夜景挑战",
+      "default_lut_id": "fuji_nc",
+      "cover_gradient": [
+        "#0C161D",
+        "#1E4D4F",
+        "#C84B31"
+      ],
+      "tags": [
+        "夜景",
+        "港风",
+        "霓虹",
+        "街头",
+        "王家卫氛围"
+      ],
+      "lighting_tip": "夜景核心是「找脸上的光」！让人脸面向便利店橱窗、红色灯箱或路灯 45° 站位，绝对不要背对所有光源站全黑处。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "M（手动模式，夜景最稳）",
+            "aperture_ideal": "f/1.4 ~ f/1.8（全开进光）",
+            "shutter_min": "1/60s ~ 1/80s（防糊片底线）",
+            "iso": "AUTO（上限 3200，可接受 6400）",
+            "ev": "-0.3（保高光招牌不过曝）",
+            "metering": "多重测光"
+          },
+          "focus": {
+            "mode": "AF-S 或 AF-C",
+            "area": "单点中 + 人脸优先开（暗光防拉风箱）"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "深色",
+            "contrast": 1,
+            "saturation": 1,
+            "sharpness": 0,
+            "picture_profile": "关（进阶可选 PP6 Cine2 控高光）",
+            "white_balance": "手动色温 4200K（暗部偏冷青，暖灯更突出）",
+            "wb_shift": {
+              "ab": "B2",
+              "gm": "G1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈 f/3.5（尽量用 16–24mm 广角端）",
+              "focal_tip": "套头拍夜景务必让人物紧贴便利店/广告灯箱补光，快门 1/50s 屏住呼吸",
+              "bokeh_tip": "ISO 上限放宽到 6400，拍完靠噪点反而有复古胶片颗粒感"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.4 全开",
+              "focal_tip": "夜拍人像性价比天花板，快门 1/80s 轻松控 ISO 在 1600 以内",
+              "bokeh_tip": "街头车灯与霓虹瞬间化成大颗圆光斑"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.4 ~ f/1.6",
+              "focal_tip": "主攻夜景半身/特写，背景全虚成梦幻港风灯海",
+              "bokeh_tip": "快门保持 ≥ 1/100s 防长焦手抖"
+            }
+          },
+          "beginner_menu_guide": [
+            "切 M 档：光圈拧到最小数字，快门拧到 1/80s，ISO 设为 AUTO（上限 3200）",
+            "按 Fn 键 → 创意风格选「深色」（对比 +1 / 饱和 +1），白平衡手动 4200K 偏 B2 G1",
+            "拍摄时让人物脸朝向橱窗/霓虹灯箱，按下半快门确认绿框锁眼再拍"
+          ],
+          "linked_lut_id": "fuji_nc"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照 / 4K30 低光视频截图（1英寸大底夜景超强）",
+          "focal_zoom": "1x（夜景优先 1x 进光最纯净；灯箱近景可切 2x）",
+          "exposure": {
+            "mode": "PRO 手动/半自动",
+            "ev": "-0.3",
+            "iso_range": "100 - 3200",
+            "shutter_tip": "三轴云台加持，静态人像快门可低至 1/40s 依然清晰"
+          },
+          "color_tone": {
+            "color_profile": "普通（夜景噪点更少）",
+            "white_balance": "手动 4200K（港风青冷夜景基调）",
+            "glamour_effect": "柔肤开（轻度，避免夜景涂抹感）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随（稳住慢快门不糊片）"
+          },
+          "beginner_menu_guide": [
+            "夜景优先保持 1x 吃满 1 英寸传感器画质，走近一点拍半身",
+            "左滑 PRO → 白平衡手动 4200K，曝光补偿拉到 -0.3 压住刺眼灯箱",
+            "人物保持 1 秒静止，按下快门利用云台防抖拍出纯净夜景"
+          ],
+          "linked_lut_id": "fuji_nc"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "1x",
+          "exposure": {
+            "ev": -0.3,
+            "shutter_hint": "1/50s",
+            "iso_hint": "ISO 800",
+            "wb_kelvin": 4200,
+            "meter_scene_label": "夜景霓虹 · 3.5 EV"
+          },
+          "linked_lut_id": "fuji_nc",
+          "lut_intensity": 85,
+          "quick_tips": [
+            "夜景主动拉低 EV -0.3，灯箱不死白、黑色夜空更干净",
+            "手机夜景优先用 1x 主摄（光圈最大），不要盲目切 3x 防糊片"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s03_shot_01",
+          "order_index": 1,
+          "title": "橱窗借光 · 便利店玻璃反光侧颜",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.16,
+            "subject_height_ratio": 0.7,
+            "pitch_deg_range": [
+              -3,
+              5
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "贴着便利店玻璃斜 30° 拍，让室内暖光打亮人脸，同时拍进玻璃倒影",
+          "director_scripts": [
+            "站在明亮橱窗前，脸转向玻璃让光打在脸上",
+            "手轻靠玻璃或拿着一罐冰饮料",
+            "眼神看向镜头旁边，带点冷酷疏离感"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s03_shot_02",
+          "order_index": 2,
+          "title": "路灯下 · 仰头借顶光情绪特写",
+          "shot_type": "近景",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.14,
+            "subject_height_ratio": 0.76,
+            "pitch_deg_range": [
+              -2,
+              6
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "人站在路灯斜前方 2 米（不是正下方！），让暖光斜打在脸上",
+          "director_scripts": [
+            "微仰起一点头，感受路灯光打在鼻梁和眼睛上",
+            "微微张嘴或轻抿嘴唇，不要大笑",
+            "手轻轻拉一下外套领口增加港风故事感"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s03_shot_03",
+          "order_index": 3,
+          "title": "人行横道 · 街头回眸抓拍",
+          "shot_type": "全身",
+          "wireframe_style": "low_angle_stride",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.24,
+            "subject_height_ratio": 0.62,
+            "pitch_deg_range": [
+              4,
+              12
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "站在斑马线尽头安全区，借红绿灯和车流光斑做背景虚化",
+          "director_scripts": [
+            "背对我往前慢走两步，脚下踩稳",
+            "听到我喊停就定住回头看我 1 秒",
+            "双手自然垂下或插外套口袋，姿势越酷越好"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s03_shot_04",
+          "order_index": 4,
+          "title": "霓虹灯箱 · 红色/青色光影半身",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.18,
+            "subject_height_ratio": 0.7,
+            "pitch_deg_range": [
+              0,
+              8
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "找一块发光彩色招牌，让彩色光斑在人物身侧或身后散开",
+          "director_scripts": [
+            "侧身靠在栏杆或墙边，离灯箱 1 米左右",
+            "单手撩一下头发或者整理耳环",
+            "眼神冷淡直视镜头，立刻有港片海报感"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s03_shot_05",
+          "order_index": 5,
+          "title": "天桥车流 · 扶栏远眺背影",
+          "shot_type": "背影",
+          "wireframe_style": "back_silhouette",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.3,
+            "subject_height_ratio": 0.55,
+            "pitch_deg_range": [
+              -6,
+              2
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "人物靠天桥左侧栏杆，右侧留出整条夜晚车灯长河",
+          "director_scripts": [
+            "双手搭在天桥栏杆上，微微前倾看下方车流",
+            "头往左转 45° 露出下颌线",
+            "保持不动 1 秒，我把背景车灯拍清晰"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s03_shot_06",
+          "order_index": 6,
+          "title": "路边小摊 · 烟火气抓拍收尾",
+          "shot_type": "互动",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.65,
+            "pitch_deg_range": [
+              -5,
+              3
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "借路边摊暖黄灯泡补光，拍出自然松弛的深夜治愈感",
+          "director_scripts": [
+            "自然拿着刚买的奶茶或小吃，假装刚咬一口",
+            "对着镜头挑眉或者歪头笑一下",
+            "身体稍微靠近桌面光源，脸会特别亮"
+          ],
+          "focal_override": "1x"
+        }
+      ]
+    },
+    {
+      "id": "scene_04_flower_field",
+      "title": "春日花海 / 樱花油菜花 · 日系清新显白",
+      "subtitle": "高亮通透不显土 · 避开人群杂乱背景",
+      "category": "花海",
+      "lighting": "柔和顺光 / 阴天漫射光",
+      "best_time": "上午 08:30 - 10:30 或 下午 15:30 - 17:30",
+      "estimated_minutes": 15,
+      "difficulty": "新手友好",
+      "default_lut_id": "canon_portrait",
+      "cover_gradient": [
+        "#2B362E",
+        "#8FA876",
+        "#F7D9E3"
+      ],
+      "tags": [
+        "花海",
+        "樱花",
+        "油菜花",
+        "日系清新",
+        "避开路人"
+      ],
+      "lighting_tip": "拍花海最怕杂乱路人与偏黄肤色！记住两招：① 用 2x/3x 长焦压缩花丛遮挡路人；② 曝光适当 +0.7 打造日系通透高调感。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.5",
+            "shutter_min": "≥ 1/250s",
+            "iso": "AUTO（上限 400）",
+            "ev": "+0.7 ~ +1.0（日系清透高调关键）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "轻淡",
+            "contrast": -2,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 5000K",
+            "wb_shift": {
+              "ab": "B1",
+              "gm": "M1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "50mm 端最大光圈 f/5.6",
+              "focal_tip": "直接拧到 50mm 长焦端拍半身，用一朵近处花枝贴近镜头做前景虚化",
+              "bokeh_tip": "前后夹花（前景花+背景花）立刻拥有大光圈梦幻感"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.8 ~ f/2.0",
+              "focal_tip": "拍人物融入花海的中景最舒服，白昼强光注意快门上限",
+              "bokeh_tip": "如果快门飙到 1/4000s 过曝，请微收光圈到 f/2.5"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "花海人像封神镜头，直接把远处游客虚成粉色/黄色油画背景",
+              "bokeh_tip": "退后 3 米拍半身，花海密度直接翻倍"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格选「轻淡」（日系清新秘籍），按右键调对比度 -2、锐度 -1",
+            "按 Fn 键 → 白平衡手动 5000K，网格微偏 B1 M1，拍油菜花时脸绝不发黄",
+            "A 档曝光补偿拧到 +0.7，开启眼部对焦，选一枝花挡在镜头边缘当朦胧前景"
+          ],
+          "linked_lut_id": "canon_portrait"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照",
+          "focal_zoom": "2x（压扁花海层次、裁掉两侧路人）",
+          "exposure": {
+            "mode": "PRO 自动曝光",
+            "ev": "+0.7",
+            "iso_range": "50 - 200",
+            "shutter_tip": "晴天光线太强时建议加 ND 滤镜或直接自动高速快门"
+          },
+          "color_tone": {
+            "color_profile": "普通（清新直出）",
+            "white_balance": "手动 5000K（防止黄花反光把脸染黄）",
+            "glamour_effect": "柔肤开（轻度 25%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 低角度举过花丛"
+          },
+          "beginner_menu_guide": [
+            "点击右侧切 2x，避免 1x 广角把四周人群全拍进去",
+            "左滑 PRO → 色温锁定 5000K，曝光补偿 +0.7 拍出空气感",
+            "把 Pocket 3 稍微伸进花丛边缘，让花朵虚化在画面前景"
+          ],
+          "linked_lut_id": "canon_portrait"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.7,
+            "shutter_hint": "1/500s",
+            "iso_hint": "ISO 50",
+            "wb_kelvin": 5000,
+            "meter_scene_label": "日间花海 · 11.2 EV"
+          },
+          "linked_lut_id": "canon_portrait",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "花海人多时多用 2x / 3x 拍半身，或仰拍以蓝天和花枝为背景",
+            "随手把身前一枝花贴近镜头边缘，自带梦幻油画前景虚化"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s04_shot_01",
+          "order_index": 1,
+          "title": "仰拍避人 · 花枝与蓝天半身",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.22,
+            "subject_height_ratio": 0.65,
+            "pitch_deg_range": [
+              10,
+              22
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "蹲下从下往上仰拍，把地面路人彻底裁出画面，背景只留花树与蓝天",
+          "director_scripts": [
+            "站在花枝最密的那棵树下",
+            "手轻轻搭在一枝低垂的花枝旁边（别折花）",
+            "稍微低头看我镜头，笑得清甜一点"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s04_shot_02",
+          "order_index": 2,
+          "title": "前景虚化 · 透过花缝看微笑",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.14,
+            "subject_height_ratio": 0.76,
+            "pitch_deg_range": [
+              -3,
+              5
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "切 3x 长焦，镜头紧贴一簇前景花朵，透过花缝对焦人物眼睛",
+          "director_scripts": [
+            "往前凑近一点，脸贴近旁边这簇花",
+            "闭上眼睛感受春风，或者轻嗅花香",
+            "保持嘴角微微上扬，画面特别日系"
+          ],
+          "focal_override": "3x"
+        },
+        {
+          "id": "s04_shot_03",
+          "order_index": 3,
+          "title": "花田漫步 · 宽帽/手提包背影回眸",
+          "shot_type": "全身",
+          "wireframe_style": "low_angle_stride",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.24,
+            "subject_height_ratio": 0.62,
+            "pitch_deg_range": [
+              2,
+              10
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "沿花田小径居中构图，低机位让花海漫过腰部",
+          "director_scripts": [
+            "沿着花间小路慢慢往前走",
+            "一只手轻轻拂过身旁的花穗",
+            "数到 3 自然回头看镜头笑"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s04_shot_04",
+          "order_index": 4,
+          "title": "蹲坐花丛 · 沉浸式被花包围",
+          "shot_type": "半身",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.18,
+            "subject_height_ratio": 0.7,
+            "pitch_deg_range": [
+              -12,
+              -4
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "让人物蹲在花丛小道边，摄影师略微俯拍，四周全是花海",
+          "director_scripts": [
+            "半蹲在花丛边，不要压到花",
+            "双手轻托下巴或者抱着草帽",
+            "抬头看镜头眨眨眼，特别减龄"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s04_shot_05",
+          "order_index": 5,
+          "title": "动感转圈 · 裙摆扬起抓拍",
+          "shot_type": "互动",
+          "wireframe_style": "full_standing",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.22,
+            "subject_height_ratio": 0.66,
+            "pitch_deg_range": [
+              2,
+              8
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "保持 1/500s 高速快门连拍，抓拍头发和裙摆飘起的瞬间",
+          "director_scripts": [
+            "站在空地原地慢慢转半圈",
+            "裙摆甩起来的时候头跟着转过来",
+            "开怀大笑，不用管头发乱不乱"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s04_shot_06",
+          "order_index": 6,
+          "title": "手捧花瓣 · 局部细节氛围收尾",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.6,
+            "pitch_deg_range": [
+              -15,
+              -5
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "特写人物双手捧着地上掉落的花瓣，只露下半张笑脸或纯手部细节",
+          "director_scripts": [
+            "捡几片地上的落花捧在手心",
+            "举到胸前对着镜头吹一口气",
+            "我连拍花瓣飞出去的瞬间"
+          ],
+          "focal_override": "2x"
+        }
+      ]
+    },
+    {
+      "id": "scene_05_couple_street_walk",
+      "title": "情侣日常牵手扫街 · 自然抓拍不尴尬",
+      "subtitle": "告别僵硬比耶 · 电影截图感恋爱实录",
+      "category": "情侣",
+      "lighting": "午后斜阳 / 街道顺侧光",
+      "best_time": "下午 15:30 - 17:30（低角度斜光拉长影子）",
+      "estimated_minutes": 15,
+      "difficulty": "新手友好",
+      "default_lut_id": "fuji_cc",
+      "cover_gradient": [
+        "#202730",
+        "#617282",
+        "#D7B996"
+      ],
+      "tags": [
+        "情侣",
+        "牵手",
+        "扫街",
+        "松弛感",
+        "胶片纪实"
+      ],
+      "lighting_tip": "情侣照最大的秘诀是「互动而不是看镜头」！用富士 CC 低饱和纪实色调，把日常散步、买饮料、过马路拍成日剧截图。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/2.8（双人同框防一人失焦）",
+            "shutter_min": "≥ 1/250s（走动抓拍不糊）",
+            "iso": "AUTO（上限 800）",
+            "ev": "+0.3",
+            "metering": "多重测光"
+          },
+          "focus": {
+            "mode": "AF-C（连拍模式开 Hi）",
+            "area": "广域 + 人脸优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "中性",
+            "contrast": 1,
+            "saturation": -1,
+            "sharpness": 0,
+            "picture_profile": "关",
+            "white_balance": "手动色温 5400K",
+            "wb_shift": {
+              "ab": "A1",
+              "gm": "G1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "f/4.0 ~ f/5.6（双人前后站位都很清晰）",
+              "focal_tip": "30–40mm 拍双人街头互动视角最像电影镜头",
+              "bokeh_tip": "把人物放在街道延伸线的黄金点上，不需要极强虚化也高级"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/2.8（务必收一点光圈！f/1.4 容易拍糊其中一个人）",
+              "focal_tip": "等效 45mm 纪实黄金焦段，带环境又有亲密感",
+              "bokeh_tip": "若单人自拍/男友视角拍女友可再拧回 f/1.8"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/2.8 ~ f/3.2",
+              "focal_tip": "需把相机架在三脚架或请路人退后 4 米抓拍，电影长焦感极强",
+              "bokeh_tip": "双人并排站立确保两张脸都在同一焦平面"
+            }
+          },
+          "beginner_menu_guide": [
+            "拍双人合影切记光圈收到 f/2.8，防止一个人清晰另一个人虚掉",
+            "按 Fn 键 → 创意风格选「中性」（对比 +1 / 饱和 -1），白平衡 5400K 偏 A1 G1（仿富士 CC 纪实感）",
+            "驱动模式调为「连拍」或「10秒定时连拍（架三脚架自拍时）」"
+          ],
+          "linked_lut_id": "fuji_cc"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（情侣自拍神器：反转屏 + 定时3秒/智能跟随）",
+          "focal_zoom": "1x（情侣自拍合影）/ 2x（牵手扫街中景）",
+          "exposure": {
+            "mode": "PRO 自动曝光",
+            "ev": "+0.3",
+            "iso_range": "50 - 800",
+            "shutter_tip": "边走边拍依托三轴防抖极稳，建议 4K60 视频边走边录再挑高清帧"
+          },
+          "color_tone": {
+            "color_profile": "普通 或 D-Log M（回 App 套富士 CC）",
+            "white_balance": "手动 5400K",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双人智能跟随（架在迷你三脚架上自动追焦）"
+          },
+          "beginner_menu_guide": [
+            "情侣两人出门没人拍？拧上原装迷你三脚架放矮墙/长椅上，开智能跟随直接走过去",
+            "左滑 PRO → 色温 5400K、EV +0.3，拍完导回 App 套「富士 CC」瞬间有日剧感",
+            "手持自拍用 1x 举高 15°，两人贴头显脸小"
+          ],
+          "linked_lut_id": "fuji_cc"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.3,
+            "shutter_hint": "1/250s",
+            "iso_hint": "ISO 80",
+            "wb_kelvin": 5400,
+            "meter_scene_label": "午后街景 · 10.5 EV"
+          },
+          "linked_lut_id": "fuji_cc",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "两个人尽量不要同时呆看镜头，一个看镜头、一个看对方最自然",
+            "男友视角牵手拍背影用 1x，路人帮拍或三脚架拍双人用 2x"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s05_shot_01",
+          "order_index": 1,
+          "title": "男友视角 · 牵手回头拉着走",
+          "shot_type": "半身",
+          "wireframe_style": "couple_walk",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.18,
+            "subject_height_ratio": 0.7,
+            "pitch_deg_range": [
+              -2,
+              6
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "摄影师左手牵着模特，右手单手持机 1x 拍进牵着的手臂引导线",
+          "director_scripts": [
+            "往前拉着我的手走，不要太快",
+            "突然转过头冲我笑一下",
+            "另一只手自然甩开或者撩头发"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s05_shot_02",
+          "order_index": 2,
+          "title": "并肩漫步 · 街道自然对视大笑",
+          "shot_type": "全身",
+          "wireframe_style": "couple_walk",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.24,
+            "subject_height_ratio": 0.62,
+            "pitch_deg_range": [
+              2,
+              8
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "固定机位在街道人行道，两人边聊边走进入画面中心",
+          "director_scripts": [
+            "手牵手慢慢往前走，谁也别看镜头",
+            "男生低头跟女生随便说句废话逗她笑",
+            "女生仰头看男生笑，直接连拍抓最自然的瞬间"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s05_shot_03",
+          "order_index": 3,
+          "title": "街角长椅 · 靠肩看远方",
+          "shot_type": "半身",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.22,
+            "subject_height_ratio": 0.64,
+            "pitch_deg_range": [
+              -4,
+              4
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "坐公园或街角长椅，2x 中焦平拍，留出上方树荫或建筑线条",
+          "director_scripts": [
+            "两人紧挨着坐，女生头自然靠在男生肩膀上",
+            "手十指紧扣放在膝盖上",
+            "两人一起看向画面左前方，氛围特别安静治愈"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s05_shot_04",
+          "order_index": 4,
+          "title": "反光镜自拍 · 路口凸面镜创意合影",
+          "shot_type": "互动",
+          "wireframe_style": "couple_walk",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.16,
+            "subject_height_ratio": 0.72,
+            "pitch_deg_range": [
+              5,
+              18
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "找老街转角圆凸面镜，2x 对准镜子中心拍下两人和整条街",
+          "director_scripts": [
+            "两人贴紧站到镜子正下方，露出上半身",
+            "男生举起相机挡住半边脸，女生探头比个小动作",
+            "对焦点点在镜子里的两个人脸上"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s05_shot_05",
+          "order_index": 5,
+          "title": "背影牵手 · 夕阳拉长双人影子",
+          "shot_type": "背影",
+          "wireframe_style": "back_silhouette",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.3,
+            "subject_height_ratio": 0.54,
+            "pitch_deg_range": [
+              -6,
+              2
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "下午逆光或侧光时把两人在地上的长影子一起框进画面下缘",
+          "director_scripts": [
+            "牵着手背对镜头继续往前慢慢走",
+            "男生手臂轻轻搭一下女生肩膀",
+            "不要回头，走出电影片尾的感觉"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s05_shot_06",
+          "order_index": 6,
+          "title": "细节特写 · 牵手与同款鞋履/饮料",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.65,
+            "pitch_deg_range": [
+              -25,
+              -5
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "只拍两人十指相扣的手，或者俯拍两双并排的鞋子+光影地面",
+          "director_scripts": [
+            "举起两杯冰美式轻轻碰杯",
+            "或者原地站定把两双鞋尖并齐",
+            "作为九宫格里的呼吸留白图超高级"
+          ],
+          "focal_override": "2x"
+        }
+      ]
+    },
+    {
+      "id": "scene_06_sunlit_park_picnic",
+      "title": "公园草坪野餐 · 树影斑驳法式松弛感",
+      "subtitle": "树荫避顶光 · 胶片绿调与奶油肌",
+      "category": "公园",
+      "lighting": "树荫柔和散射光 + 斑驳阳光",
+      "best_time": "下午 15:00 - 17:00（树叶缝隙漏出斜光）",
+      "estimated_minutes": 15,
+      "difficulty": "新手友好",
+      "default_lut_id": "fuji_cc",
+      "cover_gradient": [
+        "#1B2E22",
+        "#557A46",
+        "#E3D5B8"
+      ],
+      "tags": [
+        "公园",
+        "草坪",
+        "法式",
+        "野餐",
+        "树影"
+      ],
+      "lighting_tip": "草坪切忌大太阳暴晒（眼睛睁不开+头顶死影）！把野餐布铺在大树荫边缘，人物坐阴影里、让光斑落在草坪和肩膀上最出片。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.2",
+            "shutter_min": "≥ 1/200s",
+            "iso": "AUTO（上限 400）",
+            "ev": "+0.3",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C",
+            "area": "广域 + 眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "风景",
+            "contrast": -1,
+            "saturation": -1,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 5500K",
+            "wb_shift": {
+              "ab": "A1",
+              "gm": "M1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈 f/3.5–5.6",
+              "focal_tip": "拍草坪坐姿用 35mm 左右，避免草坪边缘透视畸变",
+              "bokeh_tip": "贴近草坪低机位拍，前景草叶自然虚化出法式电影感"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.8 ~ f/2.0",
+              "focal_tip": "能同时装进野餐布道具、大片草坪和全身坐姿",
+              "bokeh_tip": "背景树影光斑柔和油润"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8",
+              "focal_tip": "拍人物半身吃水果/看书特写，草坪绿背景奶油般化开",
+              "bokeh_tip": "机位放低与人物视线齐平，切勿站着俯拍显头大"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格选「风景」并把对比 -1、饱和 -1（压住荧光绿草地更显高级胶片绿）",
+            "白平衡调 5500K，网格微偏 A1 M1 防止树荫下绿光反到脸上显气色差",
+            "曝光补偿 +0.3，拍坐姿时摄影师一定要坐下或跪拍，与模特眼睛齐平"
+          ],
+          "linked_lut_id": "fuji_cc"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照",
+          "focal_zoom": "2x（草坪半身人像）/ 1x（俯拍野餐全景）",
+          "exposure": {
+            "mode": "PRO 自动曝光",
+            "ev": "+0.3",
+            "iso_range": "50 - 400",
+            "shutter_tip": "树荫与阳光交界处记得点一下人脸测光"
+          },
+          "color_tone": {
+            "color_profile": "D-Log M（树荫+草坪高光比保留细节）/ 普通",
+            "white_balance": "手动 5500K",
+            "glamour_effect": "柔肤开（轻度 20%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随（贴地低机位极省力，不用趴地上）"
+          },
+          "beginner_menu_guide": [
+            "拍草坪坐姿时把 Pocket 3 放低贴近草地，翻转屏看构图不用趴草坪",
+            "左滑 PRO → 色温 5500K、EV +0.3，大光比树影推荐开 D-Log M 回 App 套「富士 CC」",
+            "半身人像切 2x，俯拍野餐布全景切回 1x"
+          ],
+          "linked_lut_id": "fuji_cc"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.3,
+            "shutter_hint": "1/320s",
+            "iso_hint": "ISO 64",
+            "wb_kelvin": 5500,
+            "meter_scene_label": "树荫散射光 · 9.8 EV"
+          },
+          "linked_lut_id": "fuji_cc",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "拍草坪坐姿切忌摄影师站着拍！蹲下把镜头放低到胸口以下",
+            "利用法棍、杂志、草帽或水果遮住腿部或做手部支撑，告别手不知放哪"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s06_shot_01",
+          "order_index": 1,
+          "title": "草坪侧坐 · 抱膝歪头看镜头",
+          "shot_type": "全身",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.24,
+            "subject_height_ratio": 0.6,
+            "pitch_deg_range": [
+              -6,
+              4
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "摄影师坐草坪平拍，野餐布呈对角线铺开增加纵深感",
+          "director_scripts": [
+            "侧坐在野餐布上，双腿自然斜向一边显腿长",
+            "一只手往后撑地，另一只手轻搭膝盖",
+            "头微微歪一下，放松看镜头笑"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s06_shot_02",
+          "order_index": 2,
+          "title": "阅读氛围 · 树荫下低头翻杂志",
+          "shot_type": "半身",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.18,
+            "subject_height_ratio": 0.68,
+            "pitch_deg_range": [
+              -8,
+              2
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "切 2x/3x 避开远处公园路人，让斑驳树影落在肩膀和书页上",
+          "director_scripts": [
+            "拿起书或英文报纸自然翻看，不要看镜头",
+            "身体稍微侧向阳光来的方向",
+            "嘴角微扬，假装看到很有趣的内容"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s06_shot_03",
+          "order_index": 3,
+          "title": "高空俯拍 · 躺草坪闭眼松弛感",
+          "shot_type": "近景",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.16,
+            "subject_height_ratio": 0.72,
+            "pitch_deg_range": [
+              -85,
+              -60
+            ],
+            "roll_tolerance_deg": 5.0
+          },
+          "camera_angle_tip": "站起来垂直 90° 俯拍，把草帽或书本半盖在胸口，发丝散在草坪/布上",
+          "director_scripts": [
+            "自然躺在野餐布上，把头发稍微散开一点",
+            "一只手举起来挡住半边光斑，或者搭在草帽边缘",
+            "闭上眼睛微微笑，画面超有法式电影感"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s06_shot_04",
+          "order_index": 4,
+          "title": "水果互动 · 举起橙子/气泡水挡眼",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.14,
+            "subject_height_ratio": 0.78,
+            "pitch_deg_range": [
+              -3,
+              5
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "贴近拍情绪大特写，明亮橙色水果与绿色草坪形成高级撞色",
+          "director_scripts": [
+            "拿一颗橙子或草莓举到右眼前面遮住一只眼",
+            "另一只眼俏皮地看镜头",
+            "嘴角大大笑出来，充满夏日生命力"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s06_shot_05",
+          "order_index": 5,
+          "title": "林间背影 · 提野餐篮走向大树",
+          "shot_type": "背影",
+          "wireframe_style": "back_silhouette",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.34,
+            "subject_height_ratio": 0.48,
+            "pitch_deg_range": [
+              0,
+              8
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "用大片树冠和草坪衬托渺小人物，拍出油画般的故事开场",
+          "director_scripts": [
+            "提着编织包或草帽慢慢往大树下走",
+            "走到光柱里停一秒再迈步",
+            "不用回头，手臂自然轻轻晃动"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s06_shot_06",
+          "order_index": 6,
+          "title": "静物拼图 · 野餐布美食与光斑",
+          "shot_type": "特写",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.6,
+            "pitch_deg_range": [
+              -60,
+              -30
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "俯拍法棍、水果、花束与树影交错，作为九宫格高级氛围过渡图",
+          "director_scripts": [
+            "伸出一只手假装拿桌上的水果或倒气泡水",
+            "手部动作停顿 1 秒防模糊",
+            "留出野餐布的格子纹路做底色"
+          ],
+          "focal_override": "1x"
+        }
+      ]
+    },
+    {
+      "id": "scene_07_rainy_window_mood",
+      "title": "阴雨天落地窗 / 书店 · 高级清冷纪实感",
+      "subtitle": "没太阳也能出大片 · 德味立体暗部层次",
+      "category": "室内",
+      "lighting": "阴天落地窗漫射冷光",
+      "best_time": "全天阴雨天（室内靠窗/书店/画廊）",
+      "estimated_minutes": 12,
+      "difficulty": "进阶氛围",
+      "default_lut_id": "leica_vivid",
+      "cover_gradient": [
+        "#11151B",
+        "#314152",
+        "#8FA2B2"
+      ],
+      "tags": [
+        "阴雨天",
+        "书店",
+        "清冷感",
+        "落地窗",
+        "高级感"
+      ],
+      "lighting_tip": "阴天其实是免费超大柔光箱！别硬拉亮把高级感毁掉，故意保留一点暗部（EV -0.3）+ 冷调色温，立刻有文艺片清冷质感。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.2",
+            "shutter_min": "≥ 1/100s",
+            "iso": "AUTO（上限 1600）",
+            "ev": "-0.3（保留阴雨暗部立体感）",
+            "metering": "多重测光（或高光测光保窗外雨景）"
+          },
+          "focus": {
+            "mode": "AF-C",
+            "area": "单点中 + 眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "深色",
+            "contrast": 1,
+            "saturation": -1,
+            "sharpness": 0,
+            "picture_profile": "关",
+            "white_balance": "手动色温 4800K（高级青冷阴雨调）",
+            "wb_shift": {
+              "ab": "B2",
+              "gm": "M1"
+            },
+            "soft_skin": "关"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈 f/3.5–4.5",
+              "focal_tip": "靠窗 1 米内光线最足，24–35mm 把落地窗框拍成画框构图",
+              "bokeh_tip": "ISO 上限可开到 3200，保证快门不低于 1/80s"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.6 ~ f/1.8",
+              "focal_tip": "书店走廊与落地窗半身绝配，明暗过渡极其细腻",
+              "bokeh_tip": "利用书架边缘做前景暗角，画面立体感翻倍"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8",
+              "focal_tip": "拍玻璃雨滴与人物清冷侧颜特写，电影级景深",
+              "bokeh_tip": "贴近窗边拍眼眸高光（眼神光）"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格选「深色」（对比 +1 / 饱和 -1），还原徕卡式深邃暗部",
+            "白平衡调 4800K、网格偏 B2 M1，让阴雨天呈清冷高级灰蓝",
+            "A 档把曝光补偿拧到 -0.3，窗外雨滴不会过曝发白，人物五官更有雕塑感"
+          ],
+          "linked_lut_id": "leica_vivid"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照",
+          "focal_zoom": "2x（书店/窗边半身）/ 1x（落地窗环境构图）",
+          "exposure": {
+            "mode": "PRO 自动曝光",
+            "ev": "-0.3",
+            "iso_range": "50 - 1600",
+            "shutter_tip": "安静书店关闭提示音，依托云台防抖稳拍低照度"
+          },
+          "color_tone": {
+            "color_profile": "D-Log M（窗内暗窗外亮大光比必备）/ 普通",
+            "white_balance": "手动 4800K",
+            "glamour_effect": "关或极轻（保留清冷纪实质感）"
+          },
+          "gimbal": {
+            "follow_mode": "俯仰锁定（保持窗框与书架绝对横平竖直）"
+          },
+          "beginner_menu_guide": [
+            "书店/室内请先把机身提示音设为静音，云台选俯仰锁定让窗框线条笔直",
+            "左滑 PRO → 色温 4800K、曝光补偿 -0.3，保留深沉影调",
+            "拍完导回 App 套「徕卡生动」瞬间拉出德味立体感"
+          ],
+          "linked_lut_id": "leica_vivid"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": -0.3,
+            "shutter_hint": "1/100s",
+            "iso_hint": "ISO 320",
+            "wb_kelvin": 4800,
+            "meter_scene_label": "阴雨窗光 · 6.2 EV"
+          },
+          "linked_lut_id": "leica_vivid",
+          "lut_intensity": 80,
+          "quick_tips": [
+            "不要刻意打闪光灯或补光灯，让阴天自然光只照亮半边脸最有故事感",
+            "开启网格线，把落地窗框或书架竖线对齐屏幕边缘"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s07_shot_01",
+          "order_index": 1,
+          "title": "雨窗凝望 · 落地窗框构图剪影",
+          "shot_type": "全身",
+          "wireframe_style": "full_standing",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.24,
+            "subject_height_ratio": 0.62,
+            "pitch_deg_range": [
+              -3,
+              3
+            ],
+            "roll_tolerance_deg": 1.5
+          },
+          "camera_angle_tip": "退到室内稍暗处，用大落地窗框把人物装在画框右侧三分之一处",
+          "director_scripts": [
+            "侧身站在落地窗边，额头或肩膀轻靠窗框",
+            "双手交叉抱臂或插在风衣口袋里",
+            "安静看向窗外雨景，保持不动 2 秒"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s07_shot_02",
+          "order_index": 2,
+          "title": "清冷侧颜 · 玻璃雨滴前景特写",
+          "shot_type": "近景",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.14,
+            "subject_height_ratio": 0.76,
+            "pitch_deg_range": [
+              -3,
+              3
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "贴着带雨珠的玻璃斜拍人物，让前景雨滴虚化在画面一侧",
+          "director_scripts": [
+            "贴近玻璃，让窗光完整照亮你这半边脸",
+            "眼神淡淡看向前方，不要露齿笑",
+            "一只手轻轻贴在玻璃上增加情绪张力"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s07_shot_03",
+          "order_index": 3,
+          "title": "书架纵深 · 走廊选书抓拍",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.18,
+            "subject_height_ratio": 0.68,
+            "pitch_deg_range": [
+              -2,
+              4
+            ],
+            "roll_tolerance_deg": 1.5
+          },
+          "camera_angle_tip": "站在书架走廊尽头，用两排书架做对称引导线，焦点锁人物",
+          "director_scripts": [
+            "侧身站在书架前，手指轻轻滑过书脊",
+            "抽出一本书低头看一眼封面",
+            "保持安静专注的状态，不要看我"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s07_shot_04",
+          "order_index": 4,
+          "title": "明暗半脸 · 极简情绪肖像",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.12,
+            "subject_height_ratio": 0.8,
+            "pitch_deg_range": [
+              -3,
+              3
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "切 3x 拍伦勃朗式侧光半脸，暗部背景越简洁越好",
+          "director_scripts": [
+            "面向窗户站好，然后只把头慢慢转向我镜头",
+            "眼神直视镜头，放空发呆感最出片",
+            "下巴微收，保持呼吸平稳"
+          ],
+          "focal_override": "3x"
+        },
+        {
+          "id": "s07_shot_05",
+          "order_index": 5,
+          "title": "透明雨伞 · 屋檐下接雨互动",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.66,
+            "pitch_deg_range": [
+              -2,
+              5
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "走到屋檐门口，撑一把透明雨伞，逆光能拍出晶莹雨丝",
+          "director_scripts": [
+            "一只手撑透明伞靠在肩上",
+            "另一只手伸出屋檐外轻轻接雨滴",
+            "低头看手心或者回头淡淡看我一眼"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s07_shot_06",
+          "order_index": 6,
+          "title": "氛围收尾 · 书页与热茶窗边空镜",
+          "shot_type": "特写",
+          "wireframe_style": "seated_cafe",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.22,
+            "subject_height_ratio": 0.58,
+            "pitch_deg_range": [
+              -25,
+              -10
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "拍窗台摊开的书与冒热气的杯子，虚化背景里的雨天街景",
+          "director_scripts": [
+            "把一只手轻轻压在翻开的书页上",
+            "露出毛衣或风衣袖口质感",
+            "静止 1 秒，我对齐书页边线"
+          ],
+          "focal_override": "2x"
+        }
+      ]
+    },
+    {
+      "id": "scene_08_ancient_town_hanfu",
+      "title": "古镇 / 园林 / 寺庙红墙 · 东方静谧留白大片",
+      "subtitle": "红墙竹影高级感 · 对称建筑构图美学",
+      "category": "旅游打卡",
+      "lighting": "侧光斜射 / 红墙树影光斑",
+      "best_time": "上午 09:00 - 11:00 或 下午 15:00 - 16:30（墙面有斜竹影）",
+      "estimated_minutes": 18,
+      "difficulty": "进阶氛围",
+      "default_lut_id": "leica_vivid",
+      "cover_gradient": [
+        "#2A1210",
+        "#8C2B22",
+        "#C99A5B"
+      ],
+      "tags": [
+        "红墙",
+        "古镇",
+        "园林",
+        "国风",
+        "新中式"
+      ],
+      "lighting_tip": "拍红墙/古建筑切忌红得发紫发艳！略微压暗 EV -0.3 + 利用门洞/花窗做画框构图，人物占画面小一点、留白多一点最显东方意境。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/2.0 ~ f/2.8（兼顾建筑花窗层次）",
+            "shutter_min": "≥ 1/200s",
+            "iso": "AUTO（上限 400）",
+            "ev": "-0.3（压实红墙质感防溢出）",
+            "metering": "多重测光"
+          },
+          "focus": {
+            "mode": "AF-C",
+            "area": "单点中 + 眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "深色",
+            "contrast": 1,
+            "saturation": 0,
+            "sharpness": 0,
+            "picture_profile": "关",
+            "white_balance": "手动色温 5200K",
+            "wb_shift": {
+              "ab": "A1",
+              "gm": "G1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "f/4.0 ~ f/5.6（拍古建留白大景非常合适）",
+              "focal_tip": "20–24mm 拍门洞框架大景，50mm 拍红墙竹影半身",
+              "bokeh_tip": "多利用中式圆拱门、屏风、树枝做前景遮挡，画面层次极丰富"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/2.0 ~ f/2.8",
+              "focal_tip": "一步到位兼顾亭台楼阁与人物全身，拍新中式穿搭绝配",
+              "bokeh_tip": "收至 f/2.8 让身后红墙竹影轮廓清晰可见，别虚成一团红"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.5",
+              "focal_tip": "隔着池塘或长廊拍远景压缩，游人秒消失",
+              "bokeh_tip": "特写团扇、发簪与红墙光影极具古装剧质感"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格选「深色」（对比 +1 / 饱和 0），红墙深沉高级不发粉",
+            "白平衡手动 5200K 偏 A1 G1，给红墙添一抹温润古韵",
+            "A 档把曝光补偿降到 -0.3，开启屏幕九宫格线确保门框横平竖直"
+          ],
+          "linked_lut_id": "leica_vivid"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照",
+          "focal_zoom": "1x（宏伟古建/门洞对称）/ 2x（红墙人像）",
+          "exposure": {
+            "mode": "PRO 自动曝光",
+            "ev": "-0.3",
+            "iso_range": "50 - 400",
+            "shutter_tip": "强光红墙下 EV -0.3 可防止红色高光溢出"
+          },
+          "color_tone": {
+            "color_profile": "D-Log M（留住红墙和暗廊层次）/ 普通",
+            "white_balance": "手动 5200K",
+            "glamour_effect": "柔肤开（轻度 20%）"
+          },
+          "gimbal": {
+            "follow_mode": "俯仰锁定（拍对称古建必须绝对水平！）"
+          },
+          "beginner_menu_guide": [
+            "云台切「俯仰锁定」，对着门洞/红墙拍对称构图绝不会歪",
+            "左滑 PRO → 色温 5200K、曝光补偿 -0.3，让朱红色更沉稳厚重",
+            "拍完导回 App 套「徕卡生动」，红墙与竹影油画感拉满"
+          ],
+          "linked_lut_id": "leica_vivid"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": -0.3,
+            "shutter_hint": "1/320s",
+            "iso_hint": "ISO 50",
+            "wb_kelvin": 5200,
+            "meter_scene_label": "红墙侧光 · 10.6 EV"
+          },
+          "linked_lut_id": "leica_vivid",
+          "lut_intensity": 82,
+          "quick_tips": [
+            "拍对称门洞、走廊时一定打开水平仪，歪 2° 都会破坏高级感",
+            "尽量让人物穿素色（白/米/黑/青）站在红墙前，色彩对比最绝"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s08_shot_01",
+          "order_index": 1,
+          "title": "门洞画框 · 居中留白步入园林",
+          "shot_type": "全景",
+          "wireframe_style": "full_standing",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.34,
+            "subject_height_ratio": 0.44,
+            "pitch_deg_range": [
+              -2,
+              3
+            ],
+            "roll_tolerance_deg": 1.5
+          },
+          "camera_angle_tip": "退到圆拱门/木门后方居中，把门洞做成前景黑框，人物走在门外光亮处",
+          "director_scripts": [
+            "站在门洞外两步的阳光里，居中偏右一点",
+            "身体侧着缓缓迈步，假装刚路过",
+            "头微微抬起看亭子上方，不要看镜头"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s08_shot_02",
+          "order_index": 2,
+          "title": "红墙竹影 · 极简大留白侧站",
+          "shot_type": "全身",
+          "wireframe_style": "full_standing",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.28,
+            "subject_height_ratio": 0.56,
+            "pitch_deg_range": [
+              0,
+              6
+            ],
+            "roll_tolerance_deg": 1.5
+          },
+          "camera_angle_tip": "找一面有斜树影的红墙，人物放右下角，左上三分之二全部留白给光影",
+          "director_scripts": [
+            "贴近红墙站直，肩膀轻轻靠着墙面",
+            "双手自然交叠在身前或轻握团扇",
+            "面向有光的方向微微闭眼或低头"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s08_shot_03",
+          "order_index": 3,
+          "title": "花窗半掩 · 犹抱琵琶情绪近景",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.18,
+            "subject_height_ratio": 0.68,
+            "pitch_deg_range": [
+              -2,
+              4
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "隔着镂空木窗或长廊立柱拍人物，利用前景遮挡拍出窥视电影感",
+          "director_scripts": [
+            "走到花窗后面，脸探到有光的那格窗框里",
+            "手轻轻搭在窗棂上",
+            "眼神顺着窗户斜看远方，神态安静温柔"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s08_shot_04",
+          "order_index": 4,
+          "title": "回眸折扇 · 东方韵味半身特写",
+          "shot_type": "近景",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.14,
+            "subject_height_ratio": 0.74,
+            "pitch_deg_range": [
+              -3,
+              3
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "切 3x 压缩红墙与飞檐，拍胸上神态特写",
+          "director_scripts": [
+            "拿折扇、团扇或油纸伞半遮下巴",
+            "眼神柔和直视镜头，嘴角似笑非笑",
+            "下巴轻抬一点，脖颈线条更优雅"
+          ],
+          "focal_override": "3x"
+        },
+        {
+          "id": "s08_shot_05",
+          "order_index": 5,
+          "title": "长廊背影 · 纵深透视漫步",
+          "shot_type": "背影",
+          "wireframe_style": "back_silhouette",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.28,
+            "subject_height_ratio": 0.52,
+            "pitch_deg_range": [
+              -2,
+              4
+            ],
+            "roll_tolerance_deg": 1.5
+          },
+          "camera_angle_tip": "长廊一侧立柱形成强烈透视延伸，人物走在走廊中段光影交替处",
+          "director_scripts": [
+            "沿着走廊柱子内侧慢慢往前走",
+            "衣袖或长裙轻轻摆动，走到阳光斑块处回头",
+            "步伐放慢，我抓拍最舒展的一步"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s08_shot_06",
+          "order_index": 6,
+          "title": "飞檐光影 · 建筑与手部意境收尾",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.6,
+            "pitch_deg_range": [
+              10,
+              35
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "仰拍一角红墙瓦檐与树枝，或者特写人物轻抚红墙光斑的手",
+          "director_scripts": [
+            "把手掌张开轻轻贴在有竹影的红墙上",
+            "让阳光斑块刚好落在手背上",
+            "静止 1 秒，九宫格的禅意留白图搞定"
+          ],
+          "focal_override": "2x"
+        }
+      ]
+    },
+    {
+      "id": "scene_09_rooftop_blue_hour",
+      "title": "天台 / 江边蓝调时刻 · 冷暖撞色情绪片",
+      "subtitle": "日落后 20 分钟黄金蓝调 · 高级电影海报感",
+      "category": "夜景港风",
+      "lighting": "日落后蓝调天光 + 城市暖灯初上",
+      "best_time": "日落后 10 - 30 分钟（天空呈深钴蓝，全天仅 20 分钟！）",
+      "estimated_minutes": 15,
+      "difficulty": "夜景挑战",
+      "default_lut_id": "ricoh_gr_positive",
+      "cover_gradient": [
+        "#0D182E",
+        "#244775",
+        "#D97F38"
+      ],
+      "tags": [
+        "蓝调时刻",
+        "天台",
+        "江边",
+        "冷暖撞色",
+        "情绪大片"
+      ],
+      "lighting_tip": "蓝调时刻转瞬即逝（只有 20 分钟），提前 10 分钟到达机位调好参数！人物站城市灯光背景前，色温手动锁定 4000K 拍出绝美深邃蓝天。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A 或 M（蓝调光线变化极快，A 档更快抓拍）",
+            "aperture_ideal": "f/1.4 ~ f/2.0",
+            "shutter_min": "≥ 1/80s",
+            "iso": "AUTO（上限 3200）",
+            "ev": "-0.3（保住天空深钴蓝，不拍成灰白）",
+            "metering": "多重测光"
+          },
+          "focus": {
+            "mode": "AF-C",
+            "area": "广域 + 眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "生动",
+            "contrast": 1,
+            "saturation": 0,
+            "sharpness": 0,
+            "picture_profile": "关",
+            "white_balance": "手动色温 4000K（蓝调绝杀色温！）",
+            "wb_shift": {
+              "ab": "B2",
+              "gm": "M1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈 f/3.5–4.5",
+              "focal_tip": "用 16–24mm 拍天台/江边大景剪影，ISO 放宽至 3200，人物脸靠手机屏幕微光补一点眼神光",
+              "bokeh_tip": "蓝调时刻天色本身就是主角，不需要极限大光圈也能封神"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.4 ~ f/1.8",
+              "focal_tip": "江边半身与天际线同框最惊艳，画质极纯净",
+              "bokeh_tip": "远岸大楼暖黄灯光化成梦幻散景，冷暖对比极强"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.6 ~ f/1.8",
+              "focal_tip": "把远方高楼灯光拉近放大，拍电影级冷暖半身肖像",
+              "bokeh_tip": "注意手稳，快门保持 ≥ 1/100s"
+            }
+          },
+          "beginner_menu_guide": [
+            "最关键一步：按 Fn 键 → 白平衡手动调到 4000K，网格偏 B2 M1，天空瞬间变高级克莱因蓝",
+            "创意风格选「生动」（对比 +1 / 饱和 0），让城市暖灯和蓝天形成电影冷暖撞色",
+            "A 档曝光补偿拧到 -0.3，如果人脸太暗，可以让同行朋友把手机调成暖色壁纸从侧前方 50cm 轻轻补一点光"
+          ],
+          "linked_lut_id": "ricoh_gr_positive"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照 / 4K30 实况",
+          "focal_zoom": "1x（江景/天台大场景）/ 2x（蓝调半身）",
+          "exposure": {
+            "mode": "PRO 自动曝光",
+            "ev": "-0.3",
+            "iso_range": "100 - 1600",
+            "shutter_tip": "1 英寸传感器拍蓝调极纯净，稳稳手持即可"
+          },
+          "color_tone": {
+            "color_profile": "普通 或 D-Log M",
+            "white_balance": "手动 4000K（一定要手动！自动白平衡会把蓝调拍灰）",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随"
+          },
+          "beginner_menu_guide": [
+            "千万别用自动白平衡！左滑 PRO 手动把色温锁在 4000K",
+            "曝光补偿降到 -0.3，让深蓝天空和暖黄城市灯光层次拉满",
+            "拍完导回 App 套「理光正片」，蓝调颗粒电影感直接封神"
+          ],
+          "linked_lut_id": "ricoh_gr_positive"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "1x",
+          "exposure": {
+            "ev": -0.3,
+            "shutter_hint": "1/60s",
+            "iso_hint": "ISO 400",
+            "wb_kelvin": 4000,
+            "meter_scene_label": "蓝调时刻 · 5.1 EV"
+          },
+          "linked_lut_id": "ricoh_gr_positive",
+          "lut_intensity": 85,
+          "quick_tips": [
+            "日落后 15 分钟最蓝！提前锁好 4000K 色温与 EV -0.3",
+            "手机拍蓝调人像如果脸偏黑，开「理光正片」+ 请朋友开手机微弱暖光屏从 45° 补脸"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s09_shot_01",
+          "order_index": 1,
+          "title": "天际线背影 · 扶栏吹晚风",
+          "shot_type": "全景",
+          "wireframe_style": "back_silhouette",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.36,
+            "subject_height_ratio": 0.48,
+            "pitch_deg_range": [
+              -2,
+              6
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "把城市天际线放画面下三分之一，留出大片深蓝渐变晚空",
+          "director_scripts": [
+            "双手撑在江边或天台栏杆上，吹着晚风",
+            "身体微微斜靠，头发随风飘起来",
+            "头转 30° 看城市万家灯火"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s09_shot_02",
+          "order_index": 2,
+          "title": "暖灯反差 · 江边路灯下半身",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.18,
+            "subject_height_ratio": 0.68,
+            "pitch_deg_range": [
+              -2,
+              5
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "找江边一盏暖黄路灯打亮人物，身后是深蓝天空与江面，绝美冷暖撞色",
+          "director_scripts": [
+            "站在路灯斜前方，让暖光照亮半张脸",
+            "双手拢一下衣领或插兜",
+            "回头看向镜头，带一点温柔笑意"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s09_shot_03",
+          "order_index": 3,
+          "title": "戴耳机情绪 · 电影感侧颜特写",
+          "shot_type": "近景",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.14,
+            "subject_height_ratio": 0.76,
+            "pitch_deg_range": [
+              -3,
+              4
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "切 2x 拍清冷蓝调特写，背景虚化成点点暖黄光斑",
+          "director_scripts": [
+            "戴上头戴式耳机或有线耳机，一只手轻扶耳机",
+            "闭上眼睛微仰头听风，或者眼神看远方",
+            "不用笑，故事感直接拉满"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s09_shot_04",
+          "order_index": 4,
+          "title": "高台仰拍 · 人与晚空剪影轮廓",
+          "shot_type": "全身",
+          "wireframe_style": "low_angle_stride",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.28,
+            "subject_height_ratio": 0.58,
+            "pitch_deg_range": [
+              8,
+              18
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "压低机位大幅仰拍，把人物与深蓝天空融为一体",
+          "director_scripts": [
+            "站在台阶或空旷天台边缘安全处",
+            "张开双臂或者大步往前跨一步",
+            "抬起下巴看向天空，拍出自由电影海报"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s09_shot_05",
+          "order_index": 5,
+          "title": "手机星光 · 举起手机拍晚霞的抓拍",
+          "shot_type": "互动",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.66,
+            "pitch_deg_range": [
+              -2,
+              6
+            ],
+            "roll_tolerance_deg": 2.5
+          },
+          "camera_angle_tip": "让人物自己举手机拍江景，手机屏幕微光刚好自然照亮人脸！",
+          "director_scripts": [
+            "拿出你自己的手机假装拍对面的夜景",
+            "把屏幕亮度调亮一点，微光会打亮你的眼睛",
+            "专注看屏幕，我从斜侧方偷拍你"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s09_shot_06",
+          "order_index": 6,
+          "title": "江风落幕 · 远岸灯火与孤影收尾",
+          "shot_type": "背影",
+          "wireframe_style": "back_silhouette",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.35,
+            "subject_height_ratio": 0.45,
+            "pitch_deg_range": [
+              -4,
+              2
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "天色完全入夜前最后一拍，把江面暖色倒影与人物背影一起收进画面",
+          "director_scripts": [
+            "靠着江边栏杆慢慢往前走",
+            "一只手轻轻搭在栏杆上滑过",
+            "背影慢慢融入夜色，结束本套蓝调大片"
+          ],
+          "focal_override": "1x"
+        }
+      ]
+    },
+    {
+      "id": "scene_10_city_bw_documentary",
+      "title": "美术馆 / 地铁 / 老街 · 高反差情绪黑白纪实",
+      "subtitle": "致敬徕卡单色 · 乱背景秒变展览级大片",
+      "category": "街头",
+      "lighting": "强明暗对比光影（天井 / 走廊 / 午后硬光）",
+      "best_time": "全天皆可（晴天大太阳硬光反而最出彩！）",
+      "estimated_minutes": 12,
+      "difficulty": "进阶氛围",
+      "default_lut_id": "leica_mono",
+      "cover_gradient": [
+        "#0D0D0F",
+        "#3A3A40",
+        "#B8B8C0"
+      ],
+      "tags": [
+        "黑白",
+        "美术馆",
+        "街头纪实",
+        "光影",
+        "徕卡味"
+      ],
+      "lighting_tip": "环境色彩太杂乱、或者大中午阳光太硬拍彩色不好看？立刻切黑白模式！只看「明暗光影 + 几何线条」，人人都能拍出展览级大片。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/2.0 ~ f/4.0（保留清晰建筑线条）",
+            "shutter_min": "≥ 1/250s（街头瞬间定格）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "-0.7（压黑阴影，只留亮部光束！）",
+            "metering": "高光测光（或多重测光配 EV -0.7）"
+          },
+          "focus": {
+            "mode": "AF-C",
+            "area": "广域 + 人脸优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "黑白",
+            "contrast": 3,
+            "saturation": 0,
+            "sharpness": 1,
+            "picture_profile": "关",
+            "white_balance": "自动白平衡（黑白模式下不受色偏影响）",
+            "wb_shift": {
+              "ab": "0",
+              "gm": "0"
+            },
+            "soft_skin": "关"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "f/4.0 ~ f/5.6（黑白纪实不需要强虚化，清晰线条才高级）",
+              "focal_tip": "16–24mm 拍美术馆高挑几何楼梯，35mm 拍街头光影人物",
+              "bokeh_tip": "把测光压暗 EV -0.7，套头也能拍出徕卡高反差大师感"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/2.0 ~ f/2.8",
+              "focal_tip": "等效 45mm 经典人文焦段，进可拍肖像退可拍建筑几何",
+              "bokeh_tip": "对比度拉满 +3，暗部深邃纯黑极有银盐质感"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "隔街抓拍光束里的情绪肖像，杂乱背景直接黑化隐身",
+              "bokeh_tip": "聚焦人物眼睛高光，张力十足"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格选「黑白」，按右键把对比度拉满到 +3、锐度 +1（硬朗徕卡黑白）",
+            "A 档把曝光补偿直接拧到 -0.7（甚至 -1.0），让暗部彻底沉下去、阳光亮部发光",
+            "在取景器里直接用黑白画面找「光束、楼梯、斜影、剪影」，构图瞬间开窍"
+          ],
+          "linked_lut_id": "leica_mono"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（黑白构图在手机 App 后期套「徕卡黑白」）",
+          "focal_zoom": "1x（建筑大几何）/ 2x（人物光影）",
+          "exposure": {
+            "mode": "PRO 自动曝光",
+            "ev": "-0.7（关键：提前压暗暗部！）",
+            "iso_range": "50 - 800",
+            "shutter_tip": "拍光束中的行人保持 1/250s 以上定格步伐"
+          },
+          "color_tone": {
+            "color_profile": "普通（Pocket 3 机身无直出黑白，拍完进本 App 一键套「徕卡黑白」）",
+            "white_balance": "自动即可",
+            "glamour_effect": "关（保留纪实锐度）"
+          },
+          "gimbal": {
+            "follow_mode": "俯仰锁定（保证建筑几何线条绝对横平竖直）"
+          },
+          "beginner_menu_guide": [
+            "云台切「俯仰锁定」，对齐美术馆墙面/楼梯线条",
+            "左滑 PRO → 曝光补偿直接拉到 -0.7，只让光束里的亮部曝光正常",
+            "拍完导回本 App 点「徕卡黑白」LUT，瞬间变身森山大道/徕卡单色大片"
+          ],
+          "linked_lut_id": "leica_mono"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": -0.7,
+            "shutter_hint": "1/320s",
+            "iso_hint": "ISO 50",
+            "wb_kelvin": 5200,
+            "meter_scene_label": "高反差硬光 · 11.0 EV"
+          },
+          "linked_lut_id": "leica_mono",
+          "lut_intensity": 100,
+          "quick_tips": [
+            "直接开启「徕卡黑白」实时预览取景，你会立刻只关注光线与线条",
+            "手指在屏幕上下滑直接把 EV 压到 -0.7，拍出光影切割高级感"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s10_shot_01",
+          "order_index": 1,
+          "title": "几何阶梯 · 极小人物大建筑留白",
+          "shot_type": "全景",
+          "wireframe_style": "full_standing",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.4,
+            "subject_height_ratio": 0.35,
+            "pitch_deg_range": [
+              -8,
+              12
+            ],
+            "roll_tolerance_deg": 1.5
+          },
+          "camera_angle_tip": "退远拍完整旋转楼梯或水泥墙面，人物只占画面 1/4 制造孤独高级感",
+          "director_scripts": [
+            "站在楼梯转角或大片白墙的光影交界处",
+            "迈出一步定住，身体保持挺拔利落",
+            "不要看镜头，顺着建筑线条往前看"
+          ],
+          "focal_override": "1x"
+        },
+        {
+          "id": "s10_shot_02",
+          "order_index": 2,
+          "title": "一束光 · 走进窗光切割线",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.18,
+            "subject_height_ratio": 0.68,
+            "pitch_deg_range": [
+              -3,
+              3
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "寻找射入暗走廊的一束强光，压暗 EV -1.0 让四周变全黑",
+          "director_scripts": [
+            "慢慢移动，让那束阳光正好切过你的眼睛和鼻梁",
+            "侧脸站定，表情完全放松冷酷",
+            "一只手自然轻抚衣领或插兜"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s10_shot_03",
+          "order_index": 3,
+          "title": "硬光情绪 · 高反差黑白肖像",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.12,
+            "subject_height_ratio": 0.8,
+            "pitch_deg_range": [
+              -3,
+              3
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "切 3x 拍半明半暗面部特写，黑白模式下皮肤质感极有杂志封面范",
+          "director_scripts": [
+            "半边脸在光里，半边脸在阴影里",
+            "眼睛直直盯住镜头，眼神带一点笃定",
+            "微微抬起下巴，不用笑"
+          ],
+          "focal_override": "3x"
+        },
+        {
+          "id": "s10_shot_04",
+          "order_index": 4,
+          "title": "扶梯/走廊 · 动静对比抓拍",
+          "shot_type": "全身",
+          "wireframe_style": "low_angle_stride",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.24,
+            "subject_height_ratio": 0.62,
+            "pitch_deg_range": [
+              0,
+              8
+            ],
+            "roll_tolerance_deg": 2.0
+          },
+          "camera_angle_tip": "利用地铁通道、手扶梯或老街骑楼的重复线条做前景延伸",
+          "director_scripts": [
+            "大步从阴影走向亮处，步子迈得干脆一点",
+            "手里拎着包或外套搭在肩上",
+            "我数 3 时迅速回头瞥一眼镜头"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s10_shot_05",
+          "order_index": 5,
+          "title": "观展背影 · 与画作/光影对话",
+          "shot_type": "背影",
+          "wireframe_style": "back_silhouette",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.26,
+            "subject_height_ratio": 0.56,
+            "pitch_deg_range": [
+              -2,
+              4
+            ],
+            "roll_tolerance_deg": 1.5
+          },
+          "camera_angle_tip": "人物背对镜头站在大幅画作或光影墙前，严格横平竖直构图",
+          "director_scripts": [
+            "双手背在身后或自然垂下，安静看着墙面",
+            "脚步站定呈微侧姿，轮廓更修长",
+            "保持安静 2 秒，拍出美术馆杂志感"
+          ],
+          "focal_override": "2x"
+        },
+        {
+          "id": "s10_shot_06",
+          "order_index": 6,
+          "title": "纯影收尾 · 地面长影或墙面手影",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "pose_target_metrics": {
+            "headroom_ratio": 0.2,
+            "subject_height_ratio": 0.6,
+            "pitch_deg_range": [
+              -45,
+              -10
+            ],
+            "roll_tolerance_deg": 3.0
+          },
+          "camera_angle_tip": "只拍人物投射在水泥墙或台阶上的锐利黑影，九宫格艺术感封顶",
+          "director_scripts": [
+            "侧身站在太阳光里，让墙上投出清晰的侧脸影子",
+            "抬手做一个抚摸头发或拿咖啡的轮廓动作",
+            "保持影子轮廓干净不重叠"
+          ],
+          "focal_override": "2x"
+        }
+      ]
+    },
+    {
+      "id": "scene_11_bookstore_quiet",
+      "title": "独立书店 · 书架光影文艺大片",
+      "subtitle": "木质书架纵深感 · 柯达暖调静谧书卷气",
+      "category": "咖啡馆",
+      "lighting": "窗边柔光 / 室内暖灯",
+      "best_time": "下午 14:00 - 17:00",
+      "estimated_minutes": 15,
+      "difficulty": "新手友好",
+      "default_lut_id": "kodak_portra",
+      "cover_gradient": [
+        "#2A1F18",
+        "#7A5236",
+        "#D9A973"
+      ],
+      "tags": [
+        "书店",
+        "文艺",
+        "侧脸",
+        "室内出片",
+        "胶片"
+      ],
+      "lighting_tip": "找一排有纵深感的木书架，让人物侧身站在自然窗光落下的位置，利用前景书脊做天然虚化遮挡。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.8",
+            "shutter_min": "≥ 1/125s（防手抖糊片）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "+0.3（提亮暗部书架）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "柔和",
+            "contrast": -1,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 5200K",
+            "wb_shift": {
+              "ab": "A1",
+              "gm": "M1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈（f/3.5–5.6）",
+              "focal_tip": "拧到 35–50mm 拍半身，压缩背景更有电影感",
+              "bokeh_tip": "人物离背景 2 米以上，套头也能拍出柔和虚化"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.6 ~ f/2.0",
+              "focal_tip": "等效 45mm 黄金人文焦段，进可特写退可环境人像",
+              "bokeh_tip": "暗光下收半档到 f/1.8 兼顾锐度与奶油虚化"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "等效 84mm 空气切割机，退后 3 米拍出极简干净背景",
+              "bokeh_tip": "杂乱背景直接虚化成柔和色块"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格 → 选「柔和」，对比度 -1、锐度 -1",
+            "按 Fn 键 → 白平衡 → 手动色温 5200K，微调偏移 A1 M1",
+            "切 A 档光圈优先，曝光补偿调到 +0.3（提亮暗部书架），开启眼部对焦"
+          ],
+          "linked_lut_id": "kodak_portra"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（或 4K30 实况截图）",
+          "focal_zoom": "2x（等效 40mm）",
+          "exposure": {
+            "mode": "PRO 自动曝光 + 点击人脸锁测光",
+            "ev": "+0.3",
+            "iso_range": "50 - 800",
+            "shutter_tip": "室内或暗光保持握稳，快门不低于 1/60s"
+          },
+          "color_tone": {
+            "color_profile": "普通（直出省心）/ D-Log M（高动态推荐）",
+            "white_balance": "手动 5000K",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双击锁定人物主体"
+          },
+          "beginner_menu_guide": [
+            "点击画面右侧切到 2x（等效 40mm），人物透视最自然",
+            "左滑进入 PRO 模式，白平衡设为 手动 5000K，EV 调到 +0.3",
+            "云台微微跟随人物移动，连拍抓最松弛的一瞬间"
+          ],
+          "linked_lut_id": "kodak_portra"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.3,
+            "shutter_hint": "1/120s",
+            "iso_hint": "ISO 200",
+            "wb_kelvin": 5200,
+            "meter_scene_label": "室内窗光 · 7.6 EV"
+          },
+          "linked_lut_id": "kodak_portra",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "切 2x 长焦贴近前景书架偷拍视角，氛围感立刻拉满",
+            "点击人脸稍微往上提一点曝光，皮肤更通透"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s11_shot_01",
+          "order_index": 1,
+          "title": "书架纵深 · 伸手取书侧影",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "camera_angle_tip": "贴近一侧书架边缘做前景虚化，人站在中景三分线处",
+          "director_scripts": [
+            "假装在找书，右手轻轻摸到高处书脊",
+            "不要看镜头，眼神微微往上落到书名上",
+            "肩膀放松侧过来一点点"
+          ]
+        },
+        {
+          "id": "s11_shot_02",
+          "order_index": 2,
+          "title": "靠窗阅读 · 低头安静氛围",
+          "shot_type": "坐姿",
+          "wireframe_style": "seated_cafe",
+          "camera_angle_tip": "45° 侧前方低机位，把书页和侧脸同时框进画面",
+          "director_scripts": [
+            "把书稍微举高一点靠近锁骨位置",
+            "微微低头看书页，嘴角带一点点松弛感",
+            "左手托一下下巴，停留 2 秒"
+          ]
+        },
+        {
+          "id": "s11_shot_03",
+          "order_index": 3,
+          "title": "书页遮脸 · 情绪特写镜头",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "camera_angle_tip": "切 2x/3x 拉近，让书本上沿刚好遮住鼻尖以下",
+          "director_scripts": [
+            "把摊开的书挡在嘴唇下方，只露出眼睛",
+            "眼神轻轻看向镜头左上方窗外",
+            "保持呼吸放松不要眨眼"
+          ]
+        },
+        {
+          "id": "s11_shot_04",
+          "order_index": 4,
+          "title": "长廊背影 · 捧书慢走定调",
+          "shot_type": "全景",
+          "wireframe_style": "back_silhouette",
+          "camera_angle_tip": "居中对称构图，利用两排书架引导线指向人物",
+          "director_scripts": [
+            "怀里抱两本书，慢慢往前走三步",
+            "走完第二步轻轻回一下头看肩后"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_12_subway_motion",
+      "title": "地铁站台 · 王家卫慢门光轨",
+      "subtitle": "冷青霓虹对比 · 动静反差电影感",
+      "category": "夜景港风",
+      "lighting": "站台冷白光 / 车厢暖光",
+      "best_time": "晚间 19:30 - 22:30",
+      "estimated_minutes": 12,
+      "difficulty": "进阶出片",
+      "default_lut_id": "cinestill_800t",
+      "cover_gradient": [
+        "#091B20",
+        "#164A52",
+        "#E68A3E"
+      ],
+      "tags": [
+        "地铁",
+        "电影感",
+        "王家卫",
+        "夜景",
+        "情绪"
+      ],
+      "lighting_tip": "等列车进站或出站的 3 秒黄金窗口，让人物原地完全站稳不动，手机开实况/微慢门即可拍出绝美动静对比。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.8",
+            "shutter_min": "≥ 1/125s（防手抖糊片）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "-0.3（压暗环境突出人物）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "深沉",
+            "contrast": -1,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 4100K",
+            "wb_shift": {
+              "ab": "B2",
+              "gm": "G1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈（f/3.5–5.6）",
+              "focal_tip": "拧到 35–50mm 拍半身，压缩背景更有电影感",
+              "bokeh_tip": "人物离背景 2 米以上，套头也能拍出柔和虚化"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.6 ~ f/2.0",
+              "focal_tip": "等效 45mm 黄金人文焦段，进可特写退可环境人像",
+              "bokeh_tip": "暗光下收半档到 f/1.8 兼顾锐度与奶油虚化"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "等效 84mm 空气切割机，退后 3 米拍出极简干净背景",
+              "bokeh_tip": "杂乱背景直接虚化成柔和色块"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格 → 选「深沉」，对比度 -1、锐度 -1",
+            "按 Fn 键 → 白平衡 → 手动色温 4100K，微调偏移 B2 G1",
+            "切 A 档光圈优先，曝光补偿调到 -0.3（压暗环境突出人物），开启眼部对焦"
+          ],
+          "linked_lut_id": "cinestill_800t"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（或 4K30 实况截图）",
+          "focal_zoom": "2x（等效 40mm）",
+          "exposure": {
+            "mode": "PRO 自动曝光 + 点击人脸锁测光",
+            "ev": "-0.3",
+            "iso_range": "50 - 800",
+            "shutter_tip": "室内或暗光保持握稳，快门不低于 1/60s"
+          },
+          "color_tone": {
+            "color_profile": "普通（直出省心）/ D-Log M（高动态推荐）",
+            "white_balance": "手动 4200K",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双击锁定人物主体"
+          },
+          "beginner_menu_guide": [
+            "点击画面右侧切到 2x（等效 40mm），人物透视最自然",
+            "左滑进入 PRO 模式，白平衡设为 手动 4200K，EV 调到 -0.3",
+            "云台微微跟随人物移动，连拍抓最松弛的一瞬间"
+          ],
+          "linked_lut_id": "cinestill_800t"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": -0.3,
+            "shutter_hint": "1/30s",
+            "iso_hint": "ISO 400",
+            "wb_kelvin": 4200,
+            "meter_scene_label": "站台冷光 · 6.2 EV"
+          },
+          "linked_lut_id": "cinestill_800t",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "打开实况模式拍摄，拍完在相册切「长曝光」一键出光轨",
+            "曝光略微压暗 -0.3 EV，地铁灯光立刻变电影级"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s12_shot_01",
+          "order_index": 1,
+          "title": "站台定格 · 列车驶过光轨",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "camera_angle_tip": "人物站安全线后三分之一处，留出大片车窗光轨",
+          "director_scripts": [
+            "车来了！身体定住千万别动",
+            "眼神放空看向斜前方，保持高冷松弛感",
+            "双手插兜，坚持 3 秒"
+          ]
+        },
+        {
+          "id": "s12_shot_02",
+          "order_index": 2,
+          "title": "屏蔽门倒影 · 玻璃情绪特写",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "camera_angle_tip": "贴近玻璃斜角 30° 拍摄，把倒影和真人叠在一起",
+          "director_scripts": [
+            "稍微靠近玻璃一点，眼神看玻璃里的自己",
+            "下巴微微抬高 5°，表情清冷一点"
+          ]
+        },
+        {
+          "id": "s12_shot_03",
+          "order_index": 3,
+          "title": "扶梯仰拍 · 城市孤寂全身",
+          "shot_type": "全身",
+          "wireframe_style": "low_angle_stride",
+          "camera_angle_tip": "低机位顺着扶梯扶手斜线构图，拉长腿部线条",
+          "director_scripts": [
+            "单手轻搭扶手，回头看镜头一眼",
+            "重心放到后面那条腿，前面脚尖轻点"
+          ]
+        },
+        {
+          "id": "s12_shot_04",
+          "order_index": 4,
+          "title": "过道漫步 · 霓虹背影收尾",
+          "shot_type": "全景",
+          "wireframe_style": "back_silhouette",
+          "camera_angle_tip": "机位放低到腰部，利用天花板灯带做强透视引导",
+          "director_scripts": [
+            "戴上耳机自然往前走，步伐放慢一点",
+            "走到灯带正下方时稍微停半秒"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_13_art_gallery",
+      "title": "美术馆看展 · 极简几何高级感",
+      "subtitle": "大面积留白 + 建筑光影 · 徕卡画廊风",
+      "category": "街拍纪实",
+      "lighting": "天窗漫射光 / 展厅射灯",
+      "best_time": "上午 10:30 - 15:30",
+      "estimated_minutes": 15,
+      "difficulty": "新手友好",
+      "default_lut_id": "leica_mono_warm",
+      "cover_gradient": [
+        "#1C1C1E",
+        "#6E6E73",
+        "#E5E5EA"
+      ],
+      "tags": [
+        "美术馆",
+        "看展",
+        "高级感",
+        "极简",
+        "留白"
+      ],
+      "lighting_tip": "美术馆最忌拍满！人只占画面的 1/4 到 1/3，用干净的纯白墙面、几何楼梯和斜射光影撑起高定杂志质感。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.8",
+            "shutter_min": "≥ 1/125s（防手抖糊片）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "-0.3（保留高光墙壁纹理）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "标准",
+            "contrast": -1,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 5000K",
+            "wb_shift": {
+              "ab": "0",
+              "gm": "0"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈（f/3.5–5.6）",
+              "focal_tip": "拧到 35–50mm 拍半身，压缩背景更有电影感",
+              "bokeh_tip": "人物离背景 2 米以上，套头也能拍出柔和虚化"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.6 ~ f/2.0",
+              "focal_tip": "等效 45mm 黄金人文焦段，进可特写退可环境人像",
+              "bokeh_tip": "暗光下收半档到 f/1.8 兼顾锐度与奶油虚化"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "等效 84mm 空气切割机，退后 3 米拍出极简干净背景",
+              "bokeh_tip": "杂乱背景直接虚化成柔和色块"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格 → 选「标准」，对比度 -1、锐度 -1",
+            "按 Fn 键 → 白平衡 → 手动色温 5000K，微调偏移 0 0",
+            "切 A 档光圈优先，曝光补偿调到 -0.3（保留高光墙壁纹理），开启眼部对焦"
+          ],
+          "linked_lut_id": "leica_mono_warm"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（或 4K30 实况截图）",
+          "focal_zoom": "1x / 2x 切换",
+          "exposure": {
+            "mode": "PRO 自动曝光 + 点击人脸锁测光",
+            "ev": "-0.3",
+            "iso_range": "50 - 800",
+            "shutter_tip": "室内或暗光保持握稳，快门不低于 1/60s"
+          },
+          "color_tone": {
+            "color_profile": "普通（直出省心）/ D-Log M（高动态推荐）",
+            "white_balance": "手动 5000K",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双击锁定人物主体"
+          },
+          "beginner_menu_guide": [
+            "点击画面右侧切到 1x / 2x 切换，人物透视最自然",
+            "左滑进入 PRO 模式，白平衡设为 手动 5000K，EV 调到 -0.3",
+            "云台微微跟随人物移动，连拍抓最松弛的一瞬间"
+          ],
+          "linked_lut_id": "leica_mono_warm"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "1x",
+          "exposure": {
+            "ev": -0.3,
+            "shutter_hint": "1/200s",
+            "iso_hint": "ISO 100",
+            "wb_kelvin": 5000,
+            "meter_scene_label": "展厅天光 · 8.5 EV"
+          },
+          "linked_lut_id": "leica_mono_warm",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "打开九宫格把建筑横竖线条对齐，千万不要拍歪",
+            "适当压暗 -0.3 EV，让射灯光束和人物轮廓更高级"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s13_shot_01",
+          "order_index": 1,
+          "title": "巨幅白墙 · 极简留白侧立",
+          "shot_type": "全身",
+          "wireframe_style": "full_standing",
+          "camera_angle_tip": "人物放左下角，右上留出 70% 干净墙面与光影几何",
+          "director_scripts": [
+            "侧身站在光影斜线边缘，不要正面看镜头",
+            "一只手自然垂下，另一只手轻提包带",
+            "抬头看着斜上方画作的方向"
+          ]
+        },
+        {
+          "id": "s13_shot_02",
+          "order_index": 2,
+          "title": "观展背影 · 建筑对称构图",
+          "shot_type": "全景",
+          "wireframe_style": "back_silhouette",
+          "camera_angle_tip": "手机放胸口高度端平，让门框或画框把人物框住",
+          "director_scripts": [
+            "站在展品正前方两米处，微微歪头看展",
+            "双脚一前一后站立，体态挺拔松弛"
+          ]
+        },
+        {
+          "id": "s13_shot_03",
+          "order_index": 3,
+          "title": "旋转楼梯 · 低机位大步走",
+          "shot_type": "全身",
+          "wireframe_style": "low_angle_stride",
+          "camera_angle_tip": "仰拍突出楼梯曲线与大长腿比例",
+          "director_scripts": [
+            "沿着楼梯边缘慢慢往下走两步",
+            "眼睛看台阶，手轻轻滑过扶手"
+          ]
+        },
+        {
+          "id": "s13_shot_04",
+          "order_index": 4,
+          "title": "展厅长椅 · 极简坐姿侧颜",
+          "shot_type": "坐姿",
+          "wireframe_style": "seated_cafe",
+          "camera_angle_tip": "正侧面 90° 构图，利用长椅横线形成极简几何",
+          "director_scripts": [
+            "坐在长椅靠边三分之一处，腿斜向前伸直",
+            "身体微微前倾，双手交叠放在膝盖上"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_14_seaside_lighthouse",
+      "title": "海边灯塔 · 日系清透蓝色电影",
+      "subtitle": "富士经典正片蓝白调 · 海风清透感",
+      "category": "海边日落",
+      "lighting": "晴天顺侧光",
+      "best_time": "上午 09:00 - 11:00 或 15:30 - 17:00",
+      "estimated_minutes": 18,
+      "difficulty": "新手友好",
+      "default_lut_id": "fuji_cc",
+      "cover_gradient": [
+        "#1B3B5F",
+        "#4B86B4",
+        "#DCEEFB"
+      ],
+      "tags": [
+        "海边",
+        "日系",
+        "清透蓝",
+        "灯塔",
+        "治愈"
+      ],
+      "lighting_tip": "避开正午顶光，选顺侧光让海面呈现宝石蓝；白衬衫或浅蓝穿搭与蓝海白灯塔天生绝配。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.8",
+            "shutter_min": "≥ 1/125s（防手抖糊片）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "+0.7（拍出日系空气通透感）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "清澈",
+            "contrast": -1,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 4800K",
+            "wb_shift": {
+              "ab": "B1",
+              "gm": "0"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈（f/3.5–5.6）",
+              "focal_tip": "拧到 35–50mm 拍半身，压缩背景更有电影感",
+              "bokeh_tip": "人物离背景 2 米以上，套头也能拍出柔和虚化"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.6 ~ f/2.0",
+              "focal_tip": "等效 45mm 黄金人文焦段，进可特写退可环境人像",
+              "bokeh_tip": "暗光下收半档到 f/1.8 兼顾锐度与奶油虚化"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "等效 84mm 空气切割机，退后 3 米拍出极简干净背景",
+              "bokeh_tip": "杂乱背景直接虚化成柔和色块"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格 → 选「清澈」，对比度 -1、锐度 -1",
+            "按 Fn 键 → 白平衡 → 手动色温 4800K，微调偏移 B1 0",
+            "切 A 档光圈优先，曝光补偿调到 +0.7（拍出日系空气通透感），开启眼部对焦"
+          ],
+          "linked_lut_id": "fuji_cc"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（或 4K30 实况截图）",
+          "focal_zoom": "2x（等效 40mm）",
+          "exposure": {
+            "mode": "PRO 自动曝光 + 点击人脸锁测光",
+            "ev": "+0.5",
+            "iso_range": "50 - 800",
+            "shutter_tip": "室内或暗光保持握稳，快门不低于 1/60s"
+          },
+          "color_tone": {
+            "color_profile": "普通（直出省心）/ D-Log M（高动态推荐）",
+            "white_balance": "手动 4800K",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双击锁定人物主体"
+          },
+          "beginner_menu_guide": [
+            "点击画面右侧切到 2x（等效 40mm），人物透视最自然",
+            "左滑进入 PRO 模式，白平衡设为 手动 4800K，EV 调到 +0.5",
+            "云台微微跟随人物移动，连拍抓最松弛的一瞬间"
+          ],
+          "linked_lut_id": "fuji_cc"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.5,
+            "shutter_hint": "1/500s",
+            "iso_hint": "ISO 50",
+            "wb_kelvin": 4800,
+            "meter_scene_label": "晴日海面 · 11.2 EV"
+          },
+          "linked_lut_id": "fuji_cc",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "色温偏冷调到 4800K，海面和天空瞬间呈现日系清透蓝",
+            "提高曝光 +0.5 EV，打造通透奶油肌"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s14_shot_01",
+          "order_index": 1,
+          "title": "灯塔同框 · 海风扬发半身",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "camera_angle_tip": "灯塔放右三分线，人站左三分线形成平衡呼应",
+          "director_scripts": [
+            "面对海风微微闭眼感受一下，再自然睁眼笑",
+            "右手轻轻把吹乱的头发撩到耳后"
+          ]
+        },
+        {
+          "id": "s14_shot_02",
+          "order_index": 2,
+          "title": "栏杆凭眺 · 清透蓝色背影",
+          "shot_type": "全景",
+          "wireframe_style": "back_silhouette",
+          "camera_angle_tip": "地平线放画面下三分之一，留出 2/3 蓝天白云",
+          "director_scripts": [
+            "双手扶着海边栏杆，身体微微前倾看海",
+            "慢慢转头给一个 45° 侧脸微笑"
+          ]
+        },
+        {
+          "id": "s14_shot_03",
+          "order_index": 3,
+          "title": "堤坝漫步 · 大步抓拍元气",
+          "shot_type": "全身",
+          "wireframe_style": "low_angle_stride",
+          "camera_angle_tip": "蹲低机位，用海堤引导线延伸到远方灯塔",
+          "director_scripts": [
+            "沿着堤坝自然往前小跑两步，边跑边回头笑",
+            "手臂自然摆动起来，抓拍动态最自然"
+          ]
+        },
+        {
+          "id": "s14_shot_04",
+          "order_index": 4,
+          "title": "海风特写 · 阳光睫毛近景",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "camera_angle_tip": "2x/3x 贴近拍肩部以上，背景全是波光粼粼的蓝海",
+          "director_scripts": [
+            "脸转向有阳光的那一侧，微抬下巴",
+            "轻轻抿嘴笑，眼神清澈看向镜头"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_15_autumn_ginkgo",
+      "title": "秋日银杏林 · 暖金落叶逆光大片",
+      "subtitle": "柯达金 200 暖黄调 · 风衣氛围感",
+      "category": "公园草坪",
+      "lighting": "秋日斜阳侧逆光",
+      "best_time": "下午 15:00 - 16:45",
+      "estimated_minutes": 15,
+      "difficulty": "新手友好",
+      "default_lut_id": "fuji_nc",
+      "cover_gradient": [
+        "#3A2611",
+        "#B57B1C",
+        "#F6D06B"
+      ],
+      "tags": [
+        "秋日",
+        "银杏",
+        "风衣",
+        "落叶",
+        "暖金"
+      ],
+      "lighting_tip": "让阳光从树冠缝隙斜穿下来打亮发丝，脚下金黄落叶铺满前景，切长焦 2x/3x 压缩整片银杏林的密度。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.8",
+            "shutter_min": "≥ 1/125s（防手抖糊片）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "+0.3（肤色暖白不发黄）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "肖像",
+            "contrast": -1,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 5800K",
+            "wb_shift": {
+              "ab": "A1",
+              "gm": "M1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈（f/3.5–5.6）",
+              "focal_tip": "拧到 35–50mm 拍半身，压缩背景更有电影感",
+              "bokeh_tip": "人物离背景 2 米以上，套头也能拍出柔和虚化"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.6 ~ f/2.0",
+              "focal_tip": "等效 45mm 黄金人文焦段，进可特写退可环境人像",
+              "bokeh_tip": "暗光下收半档到 f/1.8 兼顾锐度与奶油虚化"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "等效 84mm 空气切割机，退后 3 米拍出极简干净背景",
+              "bokeh_tip": "杂乱背景直接虚化成柔和色块"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格 → 选「肖像」，对比度 -1、锐度 -1",
+            "按 Fn 键 → 白平衡 → 手动色温 5800K，微调偏移 A1 M1",
+            "切 A 档光圈优先，曝光补偿调到 +0.3（肤色暖白不发黄），开启眼部对焦"
+          ],
+          "linked_lut_id": "fuji_nc"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（或 4K30 实况截图）",
+          "focal_zoom": "2x（等效 40mm）",
+          "exposure": {
+            "mode": "PRO 自动曝光 + 点击人脸锁测光",
+            "ev": "+0.3",
+            "iso_range": "50 - 800",
+            "shutter_tip": "室内或暗光保持握稳，快门不低于 1/60s"
+          },
+          "color_tone": {
+            "color_profile": "普通（直出省心）/ D-Log M（高动态推荐）",
+            "white_balance": "手动 5700K",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双击锁定人物主体"
+          },
+          "beginner_menu_guide": [
+            "点击画面右侧切到 2x（等效 40mm），人物透视最自然",
+            "左滑进入 PRO 模式，白平衡设为 手动 5700K，EV 调到 +0.3",
+            "云台微微跟随人物移动，连拍抓最松弛的一瞬间"
+          ],
+          "linked_lut_id": "fuji_nc"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.3,
+            "shutter_hint": "1/320s",
+            "iso_hint": "ISO 80",
+            "wb_kelvin": 5700,
+            "meter_scene_label": "秋日斜阳 · 10.1 EV"
+          },
+          "linked_lut_id": "fuji_nc",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "2x 焦段最适合拍银杏林，能把满树金黄压缩成油画背景",
+            "用一片银杏叶挡在镜头边缘当暖色前景光斑"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s15_shot_01",
+          "order_index": 1,
+          "title": "银杏大道 · 风衣回眸半身",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "camera_angle_tip": "人站大道中央偏右，2x 压缩两侧金黄树冠",
+          "director_scripts": [
+            "往前走两步突然回头看镜头，衣摆带风",
+            "手插风衣口袋，肩膀微微侧开"
+          ]
+        },
+        {
+          "id": "s15_shot_02",
+          "order_index": 2,
+          "title": "手捧落叶 · 逆光情绪特写",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "camera_angle_tip": "把几片银杏叶举到靠近镜头一侧，虚化成金色前景",
+          "director_scripts": [
+            "拿一片最完整的银杏叶轻轻遮住一只眼睛",
+            "另一只眼睛带笑看镜头，头微微歪一下"
+          ]
+        },
+        {
+          "id": "s15_shot_03",
+          "order_index": 3,
+          "title": "落叶满地 · 全身氛围定调",
+          "shot_type": "全身",
+          "wireframe_style": "full_standing",
+          "camera_angle_tip": "蹲低贴近地面，让落叶占据画面下 1/5 前景",
+          "director_scripts": [
+            "低头看脚下落叶，轻轻用鞋尖拨一下叶子",
+            "表情放松像在散步，不要刻意看镜头"
+          ]
+        },
+        {
+          "id": "s15_shot_04",
+          "order_index": 4,
+          "title": "树下长椅 · 秋日慵懒坐姿",
+          "shot_type": "坐姿",
+          "wireframe_style": "seated_cafe",
+          "camera_angle_tip": "斜前方 45° 拍摄，把阳光树影一起收入画面",
+          "director_scripts": [
+            "手捧一杯热美式靠在椅背上",
+            "抬头微微眯眼看树梢透下来的阳光"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_16_night_market_food",
+      "title": "烟火夜市 · 霓虹市井胶片生活感",
+      "subtitle": "暖红灯笼 + 街头热气 · 治愈烟火气",
+      "category": "夜景港风",
+      "lighting": "暖黄摊位灯 / 霓虹招牌",
+      "best_time": "晚间 19:00 - 22:00",
+      "estimated_minutes": 15,
+      "difficulty": "新手友好",
+      "default_lut_id": "cinestill_800t",
+      "cover_gradient": [
+        "#240E0C",
+        "#9E3323",
+        "#F4A236"
+      ],
+      "tags": [
+        "夜市",
+        "烟火气",
+        "美食",
+        "胶片夜景",
+        "生活感"
+      ],
+      "lighting_tip": "让小吃摊的暖黄灯光打亮人脸，切忌背对摊位把脸拍黑！利用热气、灯笼和霓虹招牌当背景奶油光斑。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.8",
+            "shutter_min": "≥ 1/125s（防手抖糊片）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "+0.3（保住人脸亮度）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "肖像",
+            "contrast": -1,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 4400K",
+            "wb_shift": {
+              "ab": "A1",
+              "gm": "M1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈（f/3.5–5.6）",
+              "focal_tip": "拧到 35–50mm 拍半身，压缩背景更有电影感",
+              "bokeh_tip": "人物离背景 2 米以上，套头也能拍出柔和虚化"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.6 ~ f/2.0",
+              "focal_tip": "等效 45mm 黄金人文焦段，进可特写退可环境人像",
+              "bokeh_tip": "暗光下收半档到 f/1.8 兼顾锐度与奶油虚化"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "等效 84mm 空气切割机，退后 3 米拍出极简干净背景",
+              "bokeh_tip": "杂乱背景直接虚化成柔和色块"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格 → 选「肖像」，对比度 -1、锐度 -1",
+            "按 Fn 键 → 白平衡 → 手动色温 4400K，微调偏移 A1 M1",
+            "切 A 档光圈优先，曝光补偿调到 +0.3（保住人脸亮度），开启眼部对焦"
+          ],
+          "linked_lut_id": "cinestill_800t"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（或 4K30 实况截图）",
+          "focal_zoom": "2x（等效 40mm）",
+          "exposure": {
+            "mode": "PRO 自动曝光 + 点击人脸锁测光",
+            "ev": "+0.3",
+            "iso_range": "50 - 800",
+            "shutter_tip": "室内或暗光保持握稳，快门不低于 1/60s"
+          },
+          "color_tone": {
+            "color_profile": "普通（直出省心）/ D-Log M（高动态推荐）",
+            "white_balance": "手动 4500K",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双击锁定人物主体"
+          },
+          "beginner_menu_guide": [
+            "点击画面右侧切到 2x（等效 40mm），人物透视最自然",
+            "左滑进入 PRO 模式，白平衡设为 手动 4500K，EV 调到 +0.3",
+            "云台微微跟随人物移动，连拍抓最松弛的一瞬间"
+          ],
+          "linked_lut_id": "cinestill_800t"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.3,
+            "shutter_hint": "1/60s",
+            "iso_hint": "ISO 640",
+            "wb_kelvin": 4500,
+            "meter_scene_label": "夜市暖灯 · 6.5 EV"
+          },
+          "linked_lut_id": "cinestill_800t",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "站在亮灯摊位正前方 1 米处补光，肤色暖润不发灰",
+            "手持小吃靠近镜头互动，生活感瞬间拉满"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s16_shot_01",
+          "order_index": 1,
+          "title": "手举小吃 · 干杯互动特写",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "camera_angle_tip": "2x 贴近拍人手里的美食和笑脸，背景全是暖色灯笼虚化",
+          "director_scripts": [
+            "把手里的小吃/奶茶往镜头前递一下，像在请镜头吃",
+            "头微微凑近食物，笑得开心自然一点"
+          ]
+        },
+        {
+          "id": "s16_shot_02",
+          "order_index": 2,
+          "title": "灯笼街角 · 侧身回头抓拍",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "camera_angle_tip": "让上方一排灯笼斜穿画面顶部形成氛围框架",
+          "director_scripts": [
+            "假装在看旁边的摊位，听到我喊 123 就回头笑",
+            "一手拿小吃一手自然垂落"
+          ]
+        },
+        {
+          "id": "s16_shot_03",
+          "order_index": 3,
+          "title": "摊位坐姿 · 等餐生活纪实",
+          "shot_type": "坐姿",
+          "wireframe_style": "seated_cafe",
+          "camera_angle_tip": "隔着小桌偷拍视角，前景保留筷筒或饮料增加真实感",
+          "director_scripts": [
+            "双手托腮看着刚端上来的热气腾腾小吃",
+            "眼神不用看镜头，专注在食物上最有故事感"
+          ]
+        },
+        {
+          "id": "s16_shot_04",
+          "order_index": 4,
+          "title": "人潮背影 · 逛吃烟火全景",
+          "shot_type": "全景",
+          "wireframe_style": "back_silhouette",
+          "camera_angle_tip": "人群中稍微举高机位，拍出夜市热闹的纵深灯海",
+          "director_scripts": [
+            "拎着战利品慢慢融入前面灯火人群",
+            "自然走两步轻轻侧头看一眼招牌"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_17_home_morning_bed",
+      "title": "居家晨光 · 法式奶油白窗边",
+      "subtitle": "白纱窗柔和晨光 · 慵懒松弛奶油调",
+      "category": "雨天室内",
+      "lighting": "窗边柔光 / 晨间漫射光",
+      "best_time": "上午 08:30 - 11:00",
+      "estimated_minutes": 12,
+      "difficulty": "新手友好",
+      "default_lut_id": "kodak_portra",
+      "cover_gradient": [
+        "#3A322C",
+        "#A89686",
+        "#EFE8DE"
+      ],
+      "tags": [
+        "居家",
+        "晨光",
+        "奶油白",
+        "法式",
+        "慵懒"
+      ],
+      "lighting_tip": "拉上一层薄白纱帘把刺眼阳光滤成天然柔光箱，穿米白/燕麦色家居服，画面干净得像法式生活杂志。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.8",
+            "shutter_min": "≥ 1/125s（防手抖糊片）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "+0.7（拍出法式奶油高亮感）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "柔和",
+            "contrast": -1,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 5400K",
+            "wb_shift": {
+              "ab": "A1",
+              "gm": "0"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈（f/3.5–5.6）",
+              "focal_tip": "拧到 35–50mm 拍半身，压缩背景更有电影感",
+              "bokeh_tip": "人物离背景 2 米以上，套头也能拍出柔和虚化"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.6 ~ f/2.0",
+              "focal_tip": "等效 45mm 黄金人文焦段，进可特写退可环境人像",
+              "bokeh_tip": "暗光下收半档到 f/1.8 兼顾锐度与奶油虚化"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "等效 84mm 空气切割机，退后 3 米拍出极简干净背景",
+              "bokeh_tip": "杂乱背景直接虚化成柔和色块"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格 → 选「柔和」，对比度 -1、锐度 -1",
+            "按 Fn 键 → 白平衡 → 手动色温 5400K，微调偏移 A1 0",
+            "切 A 档光圈优先，曝光补偿调到 +0.7（拍出法式奶油高亮感），开启眼部对焦"
+          ],
+          "linked_lut_id": "kodak_portra"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（或 4K30 实况截图）",
+          "focal_zoom": "2x（等效 40mm）",
+          "exposure": {
+            "mode": "PRO 自动曝光 + 点击人脸锁测光",
+            "ev": "+0.7",
+            "iso_range": "50 - 800",
+            "shutter_tip": "室内或暗光保持握稳，快门不低于 1/60s"
+          },
+          "color_tone": {
+            "color_profile": "普通（直出省心）/ D-Log M（高动态推荐）",
+            "white_balance": "手动 5400K",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双击锁定人物主体"
+          },
+          "beginner_menu_guide": [
+            "点击画面右侧切到 2x（等效 40mm），人物透视最自然",
+            "左滑进入 PRO 模式，白平衡设为 手动 5400K，EV 调到 +0.7",
+            "云台微微跟随人物移动，连拍抓最松弛的一瞬间"
+          ],
+          "linked_lut_id": "kodak_portra"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.7,
+            "shutter_hint": "1/160s",
+            "iso_hint": "ISO 125",
+            "wb_kelvin": 5400,
+            "meter_scene_label": "窗边柔光 · 8.8 EV"
+          },
+          "linked_lut_id": "kodak_portra",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "把房间里的杂物移出镜头，只保留窗帘、咖啡杯和床单",
+            "曝光拉到 +0.7 EV，奶油白质感立刻出来"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s17_shot_01",
+          "order_index": 1,
+          "title": "白纱窗边 · 手捧咖啡半身",
+          "shot_type": "半身",
+          "wireframe_style": "half_side",
+          "camera_angle_tip": "让窗帘白纱垂在画面一侧做柔焦前景",
+          "director_scripts": [
+            "双手捧着热咖啡杯靠近下巴，闻一下咖啡香",
+            "眼神看向窗外晨光，保持刚睡醒的慵懒感"
+          ]
+        },
+        {
+          "id": "s17_shot_02",
+          "order_index": 2,
+          "title": "床边坐姿 · 沐浴阳光剪影",
+          "shot_type": "坐姿",
+          "wireframe_style": "seated_cafe",
+          "camera_angle_tip": "45° 侧前方机位，拍出窗光洒在肩头和被子上的层次",
+          "director_scripts": [
+            "盘腿坐在窗边床沿，背脊轻轻放松",
+            "一只手伸出去接一下窗外的阳光"
+          ]
+        },
+        {
+          "id": "s17_shot_03",
+          "order_index": 3,
+          "title": "阳光落脸 · 纯欲奶油特写",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "camera_angle_tip": "贴近拍摄局部光斑打在眼睫毛和鼻梁上的细节",
+          "director_scripts": [
+            "轻轻靠在枕头或椅背上，微微眯起眼睛享受阳光",
+            "嘴角自然微扬，不要用力摆拍"
+          ]
+        },
+        {
+          "id": "s17_shot_04",
+          "order_index": 4,
+          "title": "伸懒腰 · 晨间全身松弛感",
+          "shot_type": "全身",
+          "wireframe_style": "full_standing",
+          "camera_angle_tip": "略低机位把落地窗拉高，空间感更通透",
+          "director_scripts": [
+            "面向窗户轻轻伸个懒腰，把头发拨松一点",
+            "侧身站立，重心靠后更显松弛"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene_18_campus_playground",
+      "title": "青春操场 · 日系夕阳奔跑元气",
+      "subtitle": "红色跑道 + 橘色夕阳 · 青春电影感",
+      "category": "公园草坪",
+      "lighting": "夕阳低角度逆光",
+      "best_time": "日落前 45 分钟",
+      "estimated_minutes": 15,
+      "difficulty": "新手友好",
+      "default_lut_id": "fuji_nc",
+      "cover_gradient": [
+        "#2E1C1A",
+        "#B94E3E",
+        "#F6B56E"
+      ],
+      "tags": [
+        "操场",
+        "青春",
+        "日系",
+        "奔跑",
+        "夕阳"
+      ],
+      "lighting_tip": "红白跑道线条是最强的视觉引导！让夕阳从人物肩后打亮发丝，低机位连拍奔跑和回头瞬间最有少年/少女感。",
+      "device_base_recipes": {
+        "sony_zve10_m1": {
+          "device_model": "sony_zve10_m1",
+          "exposure": {
+            "mode": "A（光圈优先）",
+            "aperture_ideal": "f/1.8 ~ f/2.8",
+            "shutter_min": "≥ 1/125s（防手抖糊片）",
+            "iso": "AUTO（上限 1600）",
+            "ev": "+0.5（逆光提亮青春肤色）",
+            "metering": "多重测光 + 人脸优先开"
+          },
+          "focus": {
+            "mode": "AF-C（连续自动对焦）",
+            "area": "广域 + 人脸/眼部优先开"
+          },
+          "color_tone": {
+            "scheme": "creative_style",
+            "creative_style": "肖像",
+            "contrast": -1,
+            "saturation": 0,
+            "sharpness": -1,
+            "picture_profile": "关",
+            "white_balance": "手动色温 5600K",
+            "wb_shift": {
+              "ab": "A2",
+              "gm": "M1"
+            },
+            "soft_skin": "低"
+          },
+          "lens_adaptation": {
+            "e_16_50_kit": {
+              "aperture_display": "最大光圈（f/3.5–5.6）",
+              "focal_tip": "拧到 35–50mm 拍半身，压缩背景更有电影感",
+              "bokeh_tip": "人物离背景 2 米以上，套头也能拍出柔和虚化"
+            },
+            "sigma_30_f14": {
+              "aperture_display": "f/1.6 ~ f/2.0",
+              "focal_tip": "等效 45mm 黄金人文焦段，进可特写退可环境人像",
+              "bokeh_tip": "暗光下收半档到 f/1.8 兼顾锐度与奶油虚化"
+            },
+            "sigma_56_f14": {
+              "aperture_display": "f/1.8 ~ f/2.2",
+              "focal_tip": "等效 84mm 空气切割机，退后 3 米拍出极简干净背景",
+              "bokeh_tip": "杂乱背景直接虚化成柔和色块"
+            }
+          },
+          "beginner_menu_guide": [
+            "按 Fn 键 → 创意风格 → 选「肖像」，对比度 -1、锐度 -1",
+            "按 Fn 键 → 白平衡 → 手动色温 5600K，微调偏移 A2 M1",
+            "切 A 档光圈优先，曝光补偿调到 +0.5（逆光提亮青春肤色），开启眼部对焦"
+          ],
+          "linked_lut_id": "fuji_nc"
+        },
+        "dji_pocket3": {
+          "device_model": "dji_pocket3",
+          "shoot_mode": "拍照（或 4K30 实况截图）",
+          "focal_zoom": "2x（等效 40mm）",
+          "exposure": {
+            "mode": "PRO 自动曝光 + 点击人脸锁测光",
+            "ev": "+0.5",
+            "iso_range": "50 - 800",
+            "shutter_tip": "室内或暗光保持握稳，快门不低于 1/60s"
+          },
+          "color_tone": {
+            "color_profile": "普通（直出省心）/ D-Log M（高动态推荐）",
+            "white_balance": "手动 5600K",
+            "glamour_effect": "柔肤开（轻度 15%）"
+          },
+          "gimbal": {
+            "follow_mode": "云台跟随 + 双击锁定人物主体"
+          },
+          "beginner_menu_guide": [
+            "点击画面右侧切到 2x（等效 40mm），人物透视最自然",
+            "左滑进入 PRO 模式，白平衡设为 手动 5600K，EV 调到 +0.5",
+            "云台微微跟随人物移动，连拍抓最松弛的一瞬间"
+          ],
+          "linked_lut_id": "fuji_nc"
+        },
+        "phone_native": {
+          "device_model": "phone_native",
+          "focal_zoom": "2x",
+          "exposure": {
+            "ev": 0.5,
+            "shutter_hint": "1/400s",
+            "iso_hint": "ISO 80",
+            "wb_kelvin": 5600,
+            "meter_scene_label": "夕阳操场 · 9.6 EV"
+          },
+          "linked_lut_id": "fuji_nc",
+          "lut_intensity": 75,
+          "quick_tips": [
+            "切连拍模式抓拍跑动瞬间，选头发飞扬的那一张最自然",
+            "蹲低到跑道上方 50cm 拍，红白跑道线条直通天空"
+          ]
+        }
+      },
+      "shots": [
+        {
+          "id": "s18_shot_01",
+          "order_index": 1,
+          "title": "红色跑道 · 逆光奔跑回眸",
+          "shot_type": "全身",
+          "wireframe_style": "low_angle_stride",
+          "camera_angle_tip": "蹲低顺着跑道白线构图，连拍捕捉奔跑动感",
+          "director_scripts": [
+            "沿着白线轻松慢跑起来，跑三步突然回头大笑",
+            "书包或外套搭在肩上更有电影感"
+          ]
+        },
+        {
+          "id": "s18_shot_02",
+          "order_index": 2,
+          "title": "铁丝网前 · 日系青春特写",
+          "shot_type": "特写",
+          "wireframe_style": "closeup_portrait",
+          "camera_angle_tip": "2x 贴近球场铁丝网，用网格做虚化前景增加电影感",
+          "director_scripts": [
+            "手指轻轻勾住铁丝网，下巴微抬看斜上方夕阳",
+            "吹一点风让碎发飘起来，表情清澈自然"
+          ]
+        },
+        {
+          "id": "s18_shot_03",
+          "order_index": 3,
+          "title": "草坪看台 · 夕阳并肩坐姿",
+          "shot_type": "坐姿",
+          "wireframe_style": "couple_walk",
+          "camera_angle_tip": "坐在看台台阶斜上方俯拍一点点，拉出层次感",
+          "director_scripts": [
+            "坐在看台台阶上，双手往后撑着身体看夕阳",
+            "把双腿斜斜伸向画面左下角显腿长"
+          ]
+        },
+        {
+          "id": "s18_shot_04",
+          "order_index": 4,
+          "title": "球门背影 · 黄金时刻定调",
+          "shot_type": "全景",
+          "wireframe_style": "back_silhouette",
+          "camera_angle_tip": "人站草坪中央三分线，夕阳正好落在人物身旁",
+          "director_scripts": [
+            "张开双臂迎着晚风深呼吸，或者挥挥手",
+            "保持剪影轮廓清晰，不要背弓着"
+          ]
+        }
+      ]
+    }
+  ]
+}

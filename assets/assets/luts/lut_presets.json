@@ -1,0 +1,124 @@
+{
+  "version": "1.0.0",
+  "presets": [
+    {
+      "id": "natural",
+      "name": "原图",
+      "brand_code": "STD",
+      "subtitle": "真实还原 · 零色偏",
+      "description": "保留原生高光与自然肤色，适合日常记录或后期自行调色。",
+      "swatch_colors": ["#2A2A2E", "#8E8E93", "#E5E5EA"],
+      "default_intensity": 100,
+      "dlogm_compatible": false,
+      "cube_file": "assets/luts/natural.cube",
+      "color_matrix_preview": [
+        1.0, 0.0, 0.0, 0.0, 0.0,
+        0.0, 1.0, 0.0, 0.0, 0.0,
+        0.0, 0.0, 1.0, 0.0, 0.0,
+        0.0, 0.0, 0.0, 1.0, 0.0
+      ]
+    },
+    {
+      "id": "fuji_nc",
+      "name": "富士 NC",
+      "brand_code": "NC",
+      "subtitle": "复古青绿暗部 · 浓郁暖红",
+      "description": "Classic Neg 胶片氛围，阴影微青绿、日落与霓虹红调极具电影情绪感。",
+      "swatch_colors": ["#183534", "#C85A3B", "#F2C58D"],
+      "default_intensity": 80,
+      "dlogm_compatible": true,
+      "cube_file": "assets/luts/fuji_nc_v1.cube",
+      "color_matrix_preview": [
+        1.12, 0.02, -0.05, 0.0, 6.0,
+        -0.02, 1.04, 0.03, 0.0, 2.0,
+        -0.04, 0.05, 0.94, 0.0, -4.0,
+        0.0, 0.0, 0.0, 1.0, 0.0
+      ]
+    },
+    {
+      "id": "fuji_cc",
+      "name": "富士 CC",
+      "brand_code": "CC",
+      "subtitle": "克制低饱和 · 纪实高级感",
+      "description": "Classic Chrome 影调，降低高光艳俗感，天空呈高级灰蓝，街头与草坪百搭。",
+      "swatch_colors": ["#283542", "#6C8394", "#D8C8B4"],
+      "default_intensity": 75,
+      "dlogm_compatible": true,
+      "cube_file": "assets/luts/fuji_cc_v1.cube",
+      "color_matrix_preview": [
+        0.98, 0.04, -0.02, 0.0, 3.0,
+        0.01, 0.96, 0.02, 0.0, 2.0,
+        0.02, 0.03, 0.92, 0.0, 6.0,
+        0.0, 0.0, 0.0, 1.0, 0.0
+      ]
+    },
+    {
+      "id": "canon_portrait",
+      "name": "仿佳能人像",
+      "brand_code": "CN",
+      "subtitle": "通透粉嫩肤色 · 显白不发黄",
+      "description": "针对亚洲肤色优化，抑制暗黄绿偏，咖啡馆与花海人像直出显白通透。",
+      "swatch_colors": ["#F2C6C2", "#E8999E", "#FFF1EB"],
+      "default_intensity": 78,
+      "dlogm_compatible": true,
+      "cube_file": "assets/luts/canon_portrait_v1.cube",
+      "color_matrix_preview": [
+        1.07, 0.02, 0.0, 0.0, 8.0,
+        0.01, 1.01, 0.01, 0.0, 4.0,
+        0.02, 0.02, 1.03, 0.0, 5.0,
+        0.0, 0.0, 0.0, 1.0, 0.0
+      ]
+    },
+    {
+      "id": "leica_vivid",
+      "name": "徕卡生动",
+      "brand_code": "LV",
+      "subtitle": "深邃暗部 · 德味立体感",
+      "description": "强层次微反差与深沉暗部，红墙、木质建筑与雨天窗光极具油画质感。",
+      "swatch_colors": ["#1A1412", "#8C2D23", "#D9A441"],
+      "default_intensity": 82,
+      "dlogm_compatible": true,
+      "cube_file": "assets/luts/leica_vivid_v1.cube",
+      "color_matrix_preview": [
+        1.14, -0.04, -0.02, 0.0, -6.0,
+        -0.02, 1.08, -0.02, 0.0, -5.0,
+        -0.02, -0.02, 1.06, 0.0, -6.0,
+        0.0, 0.0, 0.0, 1.0, 0.0
+      ]
+    },
+    {
+      "id": "leica_mono",
+      "name": "徕卡黑白",
+      "brand_code": "LM",
+      "subtitle": "高反差情绪 · 银盐黑白纪实",
+      "description": "致敬 Leica Monochrom，细腻灰阶与深邃纯黑，光影线条下瞬间出大片。",
+      "swatch_colors": ["#0E0E10", "#6B6B73", "#ECECEF"],
+      "default_intensity": 100,
+      "dlogm_compatible": true,
+      "cube_file": "assets/luts/leica_mono_v1.cube",
+      "color_matrix_preview": [
+        0.34, 0.62, 0.14, 0.0, -14.0,
+        0.34, 0.62, 0.14, 0.0, -14.0,
+        0.34, 0.62, 0.14, 0.0, -14.0,
+        0.0, 0.0, 0.0, 1.0, 0.0
+      ]
+    },
+    {
+      "id": "ricoh_gr_positive",
+      "name": "理光正片",
+      "brand_code": "GR",
+      "subtitle": "硬朗街头 · 蓝调冷暖撞色",
+      "description": "模拟 GR Positive Film，蓝调更深沉、高光更扎实，天台蓝调与街头抓拍神器。",
+      "swatch_colors": ["#16243D", "#2E5A88", "#E68A3E"],
+      "default_intensity": 85,
+      "dlogm_compatible": true,
+      "cube_file": "assets/luts/ricoh_gr_positive_v1.cube",
+      "color_matrix_preview": [
+        1.08, -0.03, 0.02, 0.0, -4.0,
+        -0.02, 1.05, 0.02, 0.0, -3.0,
+        0.01, 0.02, 1.12, 0.0, 4.0,
+        0.0, 0.0, 0.0, 1.0, 0.0
+      ]
+    }
+  ]
+}
