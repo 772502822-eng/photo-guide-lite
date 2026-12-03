@@ -1,10 +1,10 @@
 {
     "name": "拍照引导伴侣 · 相机参数与构图指南",
     "short_name": "拍照引导伴侣",
-    "start_url": ".",
+    "start_url": "./?v=3",
     "display": "standalone",
-    "background_color": "#0A0A0C",
-    "theme_color": "#0A0A0C",
+    "background_color": "#FAFAF9",
+    "theme_color": "#FAFAF9",
     "description": "适配 Sony ZV-E10（一代）、DJI Osmo Pocket 3 与手机直拍的拍照引导与参数伴侣 Web 轻量版。",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
